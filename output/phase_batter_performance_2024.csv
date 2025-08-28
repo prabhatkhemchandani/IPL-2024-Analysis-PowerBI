@@ -1,0 +1,1643 @@
+match_id,batter,phase,batsman_runs,balls_faced,strike_rate
+1422119,AM Rahane,Middle Overs,10,7,142.86
+1422119,AM Rahane,Powerplay,17,12,141.67
+1422119,Anuj Rawat,Death Overs,28,12,233.33
+1422119,Anuj Rawat,Middle Overs,20,13,153.85
+1422119,C Green,Middle Overs,14,15,93.33
+1422119,C Green,Powerplay,4,7,57.14
+1422119,DJ Mitchell,Middle Overs,22,18,122.22
+1422119,F du Plessis,Powerplay,35,23,152.17
+1422119,GJ Maxwell,Powerplay,0,1,0.0
+1422119,KD Karthik,Death Overs,20,12,166.67
+1422119,KD Karthik,Middle Overs,18,14,128.57
+1422119,R Ravindra,Powerplay,37,15,246.67
+1422119,RA Jadeja,Death Overs,6,4,150.0
+1422119,RA Jadeja,Middle Overs,19,13,146.15
+1422119,RD Gaikwad,Powerplay,15,15,100.0
+1422119,RM Patidar,Powerplay,0,3,0.0
+1422119,S Dube,Death Overs,19,12,158.33
+1422119,S Dube,Middle Overs,15,16,93.75
+1422119,V Kohli,Middle Overs,15,12,125.0
+1422119,V Kohli,Powerplay,6,8,75.0
+1422120,AR Patel,Death Overs,9,5,180.0
+1422120,AR Patel,Middle Overs,12,8,150.0
+1422120,Abishek Porel,Death Overs,32,10,320.0
+1422120,DA Warner,Middle Overs,5,5,100.0
+1422120,DA Warner,Powerplay,24,16,150.0
+1422120,Harpreet Brar,Death Overs,2,2,100.0
+1422120,JM Bairstow,Powerplay,9,3,300.0
+1422120,JM Sharma,Middle Overs,9,9,100.0
+1422120,Kuldeep Yadav,Death Overs,1,2,50.0
+1422120,LS Livingstone,Death Overs,24,9,266.67
+1422120,LS Livingstone,Middle Overs,14,12,116.67
+1422120,MR Marsh,Powerplay,20,12,166.67
+1422120,P Simran Singh,Middle Overs,8,7,114.29
+1422120,P Simran Singh,Powerplay,18,10,180.0
+1422120,RK Bhui,Middle Overs,3,7,42.86
+1422120,RR Pant,Middle Overs,18,13,138.46
+1422120,S Dhawan,Powerplay,22,16,137.5
+1422120,SD Hope,Middle Overs,17,11,154.55
+1422120,SD Hope,Powerplay,16,14,114.29
+1422120,SM Curran,Death Overs,13,8,162.5
+1422120,SM Curran,Middle Overs,36,26,138.46
+1422120,SM Curran,Powerplay,14,13,107.69
+1422120,Shashank Singh,Death Overs,0,1,0.0
+1422120,Sumit Kumar,Death Overs,2,7,28.57
+1422120,Sumit Kumar,Middle Overs,0,2,0.0
+1422120,T Stubbs,Middle Overs,5,8,62.5
+1422121,AD Russell,Death Overs,44,14,314.29
+1422121,AD Russell,Middle Overs,20,11,181.82
+1422121,AK Markram,Middle Overs,18,13,138.46
+1422121,Abdul Samad,Death Overs,11,4,275.0
+1422121,Abdul Samad,Middle Overs,4,7,57.14
+1422121,Abhishek Sharma,Middle Overs,4,2,200.0
+1422121,Abhishek Sharma,Powerplay,28,17,164.71
+1422121,H Klaasen,Death Overs,42,13,323.08
+1422121,H Klaasen,Middle Overs,21,16,131.25
+1422121,M Jansen,Death Overs,1,1,100.0
+1422121,MA Agarwal,Powerplay,32,21,152.38
+1422121,MA Starc,Death Overs,6,3,200.0
+1422121,N Rana,Middle Overs,1,2,50.0
+1422121,N Rana,Powerplay,8,9,88.89
+1422121,PD Salt,Middle Overs,25,18,138.89
+1422121,PD Salt,Powerplay,29,22,131.82
+1422121,PJ Cummins,Death Overs,0,1,0.0
+1422121,RA Tripathi,Middle Overs,18,16,112.5
+1422121,RA Tripathi,Powerplay,2,4,50.0
+1422121,RK Singh,Death Overs,13,8,162.5
+1422121,RK Singh,Middle Overs,10,7,142.86
+1422121,Ramandeep Singh,Middle Overs,35,17,205.88
+1422121,SP Narine,Powerplay,2,4,50.0
+1422121,SS Iyer,Powerplay,0,2,0.0
+1422121,Shahbaz Ahmed,Death Overs,16,5,320.0
+1422121,VR Iyer,Powerplay,7,5,140.0
+1422122,A Badoni,Powerplay,1,5,20.0
+1422122,D Padikkal,Powerplay,0,3,0.0
+1422122,DJ Hooda,Middle Overs,0,1,0.0
+1422122,DJ Hooda,Powerplay,26,12,216.67
+1422122,Dhruv Jurel,Death Overs,20,12,166.67
+1422122,JC Buttler,Powerplay,11,9,122.22
+1422122,KH Pandya,Death Overs,3,5,60.0
+1422122,KL Rahul,Death Overs,0,1,0.0
+1422122,KL Rahul,Middle Overs,41,26,157.69
+1422122,KL Rahul,Powerplay,17,17,100.0
+1422122,MP Stoinis,Death Overs,3,4,75.0
+1422122,N Pooran,Death Overs,18,14,128.57
+1422122,N Pooran,Middle Overs,46,27,170.37
+1422122,Q de Kock,Powerplay,4,5,80.0
+1422122,R Parag,Middle Overs,39,24,162.5
+1422122,R Parag,Powerplay,4,5,80.0
+1422122,SO Hetmyer,Death Overs,0,2,0.0
+1422122,SO Hetmyer,Middle Overs,5,5,100.0
+1422122,SV Samson,Death Overs,21,11,190.91
+1422122,SV Samson,Middle Overs,42,25,168.0
+1422122,SV Samson,Powerplay,19,16,118.75
+1422122,YBK Jaiswal,Powerplay,24,12,200.0
+1422123,Azmatullah Omarzai,Middle Overs,17,11,154.55
+1422123,B Sai Sudharsan,Death Overs,0,1,0.0
+1422123,B Sai Sudharsan,Middle Overs,40,31,129.03
+1422123,B Sai Sudharsan,Powerplay,5,7,71.43
+1422123,D Brevis,Middle Overs,38,27,140.74
+1422123,D Brevis,Powerplay,8,11,72.73
+1422123,DA Miller,Death Overs,0,1,0.0
+1422123,DA Miller,Middle Overs,12,10,120.0
+1422123,G Coetzee,Death Overs,1,3,33.33
+1422123,HH Pandya,Death Overs,11,4,275.0
+1422123,Ishan Kishan,Powerplay,0,4,0.0
+1422123,JJ Bumrah,Death Overs,1,1,100.0
+1422123,Naman Dhir,Powerplay,20,10,200.0
+1422123,PP Chawla,Death Overs,0,1,0.0
+1422123,R Tewatia,Death Overs,22,15,146.67
+1422123,RG Sharma,Middle Overs,18,12,150.0
+1422123,RG Sharma,Powerplay,25,17,147.06
+1422123,Rashid Khan,Death Overs,4,3,133.33
+1422123,SZ Mulani,Death Overs,1,1,100.0
+1422123,Shubman Gill,Middle Overs,1,2,50.0
+1422123,Shubman Gill,Powerplay,30,20,150.0
+1422123,TH David,Death Overs,10,9,111.11
+1422123,TH David,Middle Overs,1,1,100.0
+1422123,Tilak Varma,Death Overs,7,5,140.0
+1422123,Tilak Varma,Middle Overs,18,14,128.57
+1422123,V Shankar,Death Overs,6,5,120.0
+1422123,WP Saha,Powerplay,19,15,126.67
+1422124,Anuj Rawat,Death Overs,0,2,0.0
+1422124,Anuj Rawat,Middle Overs,11,12,91.67
+1422124,C Green,Powerplay,3,5,60.0
+1422124,F du Plessis,Powerplay,3,7,42.86
+1422124,GJ Maxwell,Middle Overs,3,5,60.0
+1422124,Harpreet Brar,Death Overs,2,2,100.0
+1422124,JM Bairstow,Powerplay,8,6,133.33
+1422124,JM Sharma,Death Overs,8,9,88.89
+1422124,JM Sharma,Middle Overs,19,11,172.73
+1422124,KD Karthik,Death Overs,28,10,280.0
+1422124,LS Livingstone,Middle Overs,17,13,130.77
+1422124,MK Lomror,Death Overs,17,8,212.5
+1422124,P Simran Singh,Middle Overs,8,5,160.0
+1422124,P Simran Singh,Powerplay,17,12,141.67
+1422124,RM Patidar,Middle Overs,11,12,91.67
+1422124,RM Patidar,Powerplay,7,6,116.67
+1422124,S Dhawan,Middle Overs,22,13,169.23
+1422124,S Dhawan,Powerplay,23,24,95.83
+1422124,SM Curran,Death Overs,9,5,180.0
+1422124,SM Curran,Middle Overs,14,12,116.67
+1422124,Shashank Singh,Death Overs,21,8,262.5
+1422124,V Kohli,Middle Overs,40,25,160.0
+1422124,V Kohli,Powerplay,37,24,154.17
+1422125,AM Rahane,Middle Overs,8,7,114.29
+1422125,AM Rahane,Powerplay,4,5,80.0
+1422125,Azmatullah Omarzai,Middle Overs,11,10,110.0
+1422125,B Sai Sudharsan,Middle Overs,26,21,123.81
+1422125,B Sai Sudharsan,Powerplay,11,10,110.0
+1422125,DA Miller,Middle Overs,21,16,131.25
+1422125,DJ Mitchell,Death Overs,10,8,125.0
+1422125,DJ Mitchell,Middle Overs,14,12,116.67
+1422125,R Ravindra,Powerplay,46,20,230.0
+1422125,R Tewatia,Death Overs,6,7,85.71
+1422125,R Tewatia,Middle Overs,0,4,0.0
+1422125,RA Jadeja,Death Overs,7,3,233.33
+1422125,RD Gaikwad,Middle Overs,26,19,136.84
+1422125,RD Gaikwad,Powerplay,20,17,117.65
+1422125,Rashid Khan,Death Overs,0,1,0.0
+1422125,Rashid Khan,Middle Overs,1,1,100.0
+1422125,S Dube,Death Overs,10,7,142.86
+1422125,S Dube,Middle Overs,41,16,256.25
+1422125,SH Johnson,Death Overs,5,5,100.0
+1422125,Sameer Rizvi,Death Overs,14,6,233.33
+1422125,Shubman Gill,Powerplay,8,5,160.0
+1422125,UT Yadav,Death Overs,10,11,90.91
+1422125,V Shankar,Middle Overs,2,2,100.0
+1422125,V Shankar,Powerplay,10,10,100.0
+1422125,WP Saha,Powerplay,21,17,123.53
+1422126,AK Markram,Death Overs,8,5,160.0
+1422126,AK Markram,Middle Overs,34,23,147.83
+1422126,Abhishek Sharma,Middle Overs,36,15,240.0
+1422126,Abhishek Sharma,Powerplay,27,8,337.5
+1422126,H Klaasen,Death Overs,50,19,263.16
+1422126,H Klaasen,Middle Overs,30,15,200.0
+1422126,HH Pandya,Death Overs,2,3,66.67
+1422126,HH Pandya,Middle Overs,22,17,129.41
+1422126,Ishan Kishan,Powerplay,34,13,261.54
+1422126,MA Agarwal,Powerplay,11,13,84.62
+1422126,Naman Dhir,Middle Overs,16,8,200.0
+1422126,Naman Dhir,Powerplay,14,6,233.33
+1422126,R Shepherd,Death Overs,15,6,250.0
+1422126,RG Sharma,Powerplay,26,12,216.67
+1422126,TH David,Death Overs,38,15,253.33
+1422126,TH David,Middle Overs,4,7,57.14
+1422126,TM Head,Middle Overs,1,2,50.0
+1422126,TM Head,Powerplay,61,22,277.27
+1422126,Tilak Varma,Middle Overs,53,23,230.43
+1422126,Tilak Varma,Powerplay,11,11,100.0
+1422127,AR Patel,Death Overs,12,11,109.09
+1422127,AR Patel,Middle Overs,3,2,150.0
+1422127,Abishek Porel,Middle Overs,9,10,90.0
+1422127,DA Warner,Middle Overs,17,14,121.43
+1422127,DA Warner,Powerplay,32,20,160.0
+1422127,Dhruv Jurel,Death Overs,12,6,200.0
+1422127,Dhruv Jurel,Middle Overs,8,6,133.33
+1422127,JC Buttler,Middle Overs,0,1,0.0
+1422127,JC Buttler,Powerplay,11,15,73.33
+1422127,MR Marsh,Powerplay,23,12,191.67
+1422127,R Ashwin,Middle Overs,29,19,152.63
+1422127,R Parag,Death Overs,34,11,309.09
+1422127,R Parag,Middle Overs,48,28,171.43
+1422127,R Parag,Powerplay,2,6,33.33
+1422127,RK Bhui,Powerplay,0,2,0.0
+1422127,RR Pant,Middle Overs,21,18,116.67
+1422127,RR Pant,Powerplay,7,8,87.5
+1422127,SO Hetmyer,Death Overs,14,7,200.0
+1422127,SV Samson,Powerplay,15,14,107.14
+1422127,T Stubbs,Death Overs,33,13,253.85
+1422127,T Stubbs,Middle Overs,11,10,110.0
+1422127,YBK Jaiswal,Powerplay,5,7,71.43
+1422128,Anuj Rawat,Death Overs,3,3,100.0
+1422128,C Green,Middle Overs,8,5,160.0
+1422128,C Green,Powerplay,25,16,156.25
+1422128,F du Plessis,Powerplay,8,6,133.33
+1422128,GJ Maxwell,Middle Overs,28,19,147.37
+1422128,KD Karthik,Death Overs,20,8,250.0
+1422128,PD Salt,Middle Overs,1,3,33.33
+1422128,PD Salt,Powerplay,29,17,170.59
+1422128,RK Singh,Death Overs,3,3,100.0
+1422128,RK Singh,Middle Overs,2,2,100.0
+1422128,RM Patidar,Death Overs,1,2,50.0
+1422128,RM Patidar,Middle Overs,2,2,100.0
+1422128,SP Narine,Powerplay,47,22,213.64
+1422128,SS Iyer,Death Overs,7,2,350.0
+1422128,SS Iyer,Middle Overs,32,22,145.45
+1422128,V Kohli,Death Overs,16,11,145.45
+1422128,V Kohli,Middle Overs,37,28,132.14
+1422128,V Kohli,Powerplay,30,20,150.0
+1422128,VR Iyer,Middle Overs,47,27,174.07
+1422128,VR Iyer,Powerplay,3,3,100.0
+1422129,A Badoni,Death Overs,4,5,80.0
+1422129,A Badoni,Middle Overs,4,5,80.0
+1422129,D Padikkal,Powerplay,9,6,150.0
+1422129,JM Bairstow,Middle Overs,20,14,142.86
+1422129,JM Bairstow,Powerplay,22,15,146.67
+1422129,JM Sharma,Middle Overs,6,9,66.67
+1422129,KH Pandya,Death Overs,33,17,194.12
+1422129,KH Pandya,Middle Overs,10,5,200.0
+1422129,KL Rahul,Powerplay,15,9,166.67
+1422129,LS Livingstone,Death Overs,27,15,180.0
+1422129,LS Livingstone,Middle Overs,1,2,50.0
+1422129,MP Stoinis,Middle Overs,15,8,187.5
+1422129,MP Stoinis,Powerplay,4,4,100.0
+1422129,Mohsin Khan,Death Overs,2,1,200.0
+1422129,N Pooran,Middle Overs,42,21,200.0
+1422129,P Simran Singh,Middle Overs,19,7,271.43
+1422129,Q de Kock,Middle Overs,22,15,146.67
+1422129,Q de Kock,Powerplay,32,23,139.13
+1422129,Ravi Bishnoi,Death Overs,0,1,0.0
+1422129,S Dhawan,Death Overs,0,1,0.0
+1422129,S Dhawan,Middle Overs,27,22,122.73
+1422129,S Dhawan,Powerplay,43,27,159.26
+1422129,SM Curran,Death Overs,0,1,0.0
+1422129,Shashank Singh,Death Overs,9,7,128.57
+1422130,AK Markram,Middle Overs,15,17,88.24
+1422130,AK Markram,Powerplay,2,2,100.0
+1422130,Abdul Samad,Death Overs,19,10,190.0
+1422130,Abdul Samad,Middle Overs,10,4,250.0
+1422130,Abhishek Sharma,Middle Overs,9,11,81.82
+1422130,Abhishek Sharma,Powerplay,20,9,222.22
+1422130,B Sai Sudharsan,Death Overs,0,1,0.0
+1422130,B Sai Sudharsan,Middle Overs,34,25,136.0
+1422130,B Sai Sudharsan,Powerplay,11,10,110.0
+1422130,DA Miller,Death Overs,16,7,228.57
+1422130,DA Miller,Middle Overs,28,20,140.0
+1422130,H Klaasen,Middle Overs,24,13,184.62
+1422130,MA Agarwal,Powerplay,16,17,94.12
+1422130,PJ Cummins,Death Overs,2,2,100.0
+1422130,Shahbaz Ahmed,Death Overs,13,11,118.18
+1422130,Shahbaz Ahmed,Middle Overs,9,9,100.0
+1422130,Shubman Gill,Middle Overs,14,9,155.56
+1422130,Shubman Gill,Powerplay,22,19,115.79
+1422130,TM Head,Powerplay,19,14,135.71
+1422130,V Shankar,Death Overs,14,11,127.27
+1422130,WP Saha,Powerplay,25,13,192.31
+1422130,Washington Sundar,Death Overs,0,1,0.0
+1422131,AM Rahane,Middle Overs,25,13,192.31
+1422131,AM Rahane,Powerplay,20,17,117.65
+1422131,AR Patel,Death Overs,6,7,85.71
+1422131,AR Patel,Middle Overs,1,1,100.0
+1422131,Abishek Porel,Death Overs,9,6,150.0
+1422131,DA Warner,Middle Overs,11,9,122.22
+1422131,DA Warner,Powerplay,41,26,157.69
+1422131,DJ Mitchell,Middle Overs,23,15,153.33
+1422131,DJ Mitchell,Powerplay,11,11,100.0
+1422131,MR Marsh,Middle Overs,18,12,150.0
+1422131,MS Dhoni,Death Overs,37,16,231.25
+1422131,PP Shaw,Middle Overs,12,10,120.0
+1422131,PP Shaw,Powerplay,31,17,182.35
+1422131,R Ravindra,Powerplay,2,12,16.67
+1422131,RA Jadeja,Death Overs,10,7,142.86
+1422131,RA Jadeja,Middle Overs,11,10,110.0
+1422131,RD Gaikwad,Powerplay,1,2,50.0
+1422131,RR Pant,Death Overs,30,12,250.0
+1422131,RR Pant,Middle Overs,21,20,105.0
+1422131,S Dube,Death Overs,0,1,0.0
+1422131,S Dube,Middle Overs,18,16,112.5
+1422131,Sameer Rizvi,Middle Overs,0,1,0.0
+1422131,T Stubbs,Middle Overs,0,2,0.0
+1422132,Akash Madhwal,Death Overs,4,5,80.0
+1422132,D Brevis,Powerplay,0,1,0.0
+1422132,G Coetzee,Death Overs,0,3,0.0
+1422132,G Coetzee,Middle Overs,4,6,66.67
+1422132,HH Pandya,Middle Overs,14,11,127.27
+1422132,HH Pandya,Powerplay,20,10,200.0
+1422132,Ishan Kishan,Powerplay,16,14,114.29
+1422132,JC Buttler,Powerplay,13,16,81.25
+1422132,JJ Bumrah,Death Overs,8,9,88.89
+1422132,Naman Dhir,Powerplay,0,1,0.0
+1422132,PP Chawla,Middle Overs,3,6,50.0
+1422132,R Ashwin,Middle Overs,15,14,107.14
+1422132,R Ashwin,Powerplay,1,2,50.0
+1422132,R Parag,Middle Overs,50,31,161.29
+1422132,R Parag,Powerplay,4,8,50.0
+1422132,RG Sharma,Powerplay,0,1,0.0
+1422132,SB Dubey,Middle Overs,8,6,133.33
+1422132,SV Samson,Powerplay,12,10,120.0
+1422132,TH David,Death Overs,1,7,14.29
+1422132,TH David,Middle Overs,16,17,94.12
+1422132,Tilak Varma,Middle Overs,11,14,78.57
+1422132,Tilak Varma,Powerplay,21,15,140.0
+1422132,YBK Jaiswal,Powerplay,10,6,166.67
+1422133,A Badoni,Death Overs,0,3,0.0
+1422133,Anuj Rawat,Middle Overs,11,21,52.38
+1422133,C Green,Middle Overs,4,4,100.0
+1422133,C Green,Powerplay,5,5,100.0
+1422133,D Padikkal,Middle Overs,3,5,60.0
+1422133,D Padikkal,Powerplay,3,6,50.0
+1422133,F du Plessis,Powerplay,19,13,146.15
+1422133,GJ Maxwell,Powerplay,0,2,0.0
+1422133,KD Karthik,Death Overs,1,2,50.0
+1422133,KD Karthik,Middle Overs,3,6,50.0
+1422133,KL Rahul,Powerplay,20,14,142.86
+1422133,MK Lomror,Death Overs,11,5,220.0
+1422133,MK Lomror,Middle Overs,22,8,275.0
+1422133,MP Stoinis,Middle Overs,24,15,160.0
+1422133,Mayank Dagar,Death Overs,0,1,0.0
+1422133,Mohammed Siraj,Death Overs,12,8,150.0
+1422133,N Pooran,Death Overs,38,18,211.11
+1422133,N Pooran,Middle Overs,2,3,66.67
+1422133,Q de Kock,Death Overs,1,3,33.33
+1422133,Q de Kock,Middle Overs,45,31,145.16
+1422133,Q de Kock,Powerplay,35,22,159.09
+1422133,RJW Topley,Death Overs,3,6,50.0
+1422133,RM Patidar,Middle Overs,22,15,146.67
+1422133,RM Patidar,Powerplay,7,6,116.67
+1422133,V Kohli,Powerplay,22,16,137.5
+1422134,A Nortje,Death Overs,3,4,75.0
+1422134,A Nortje,Middle Overs,1,2,50.0
+1422134,A Raghuvanshi,Middle Overs,41,21,195.24
+1422134,A Raghuvanshi,Powerplay,13,6,216.67
+1422134,AD Russell,Death Overs,14,7,200.0
+1422134,AD Russell,Middle Overs,27,12,225.0
+1422134,AR Patel,Middle Overs,0,1,0.0
+1422134,Abishek Porel,Powerplay,0,5,0.0
+1422134,DA Warner,Powerplay,18,13,138.46
+1422134,I Sharma,Death Overs,1,3,33.33
+1422134,MA Starc,Death Overs,1,1,100.0
+1422134,MR Marsh,Powerplay,0,2,0.0
+1422134,PD Salt,Powerplay,18,12,150.0
+1422134,PP Shaw,Powerplay,10,7,142.86
+1422134,RK Singh,Death Overs,26,8,325.0
+1422134,RR Pant,Middle Overs,35,19,184.21
+1422134,RR Pant,Powerplay,20,6,333.33
+1422134,Ramandeep Singh,Death Overs,2,2,100.0
+1422134,Rasikh Salam,Death Overs,0,1,0.0
+1422134,Rasikh Salam,Middle Overs,1,4,25.0
+1422134,SP Narine,Middle Overs,31,15,206.67
+1422134,SP Narine,Powerplay,54,24,225.0
+1422134,SS Iyer,Death Overs,13,5,260.0
+1422134,SS Iyer,Middle Overs,5,6,83.33
+1422134,Sumit Kumar,Middle Overs,7,6,116.67
+1422134,T Stubbs,Middle Overs,43,23,186.96
+1422134,T Stubbs,Powerplay,11,9,122.22
+1422134,VR Iyer,Death Overs,5,2,250.0
+1422135,Ashutosh Sharma,Death Overs,29,15,193.33
+1422135,Ashutosh Sharma,Middle Overs,2,2,100.0
+1422135,B Sai Sudharsan,Middle Overs,33,19,173.68
+1422135,Harpreet Brar,Death Overs,1,2,50.0
+1422135,JM Bairstow,Powerplay,22,13,169.23
+1422135,JM Sharma,Middle Overs,16,8,200.0
+1422135,KS Williamson,Middle Overs,6,5,120.0
+1422135,KS Williamson,Powerplay,20,17,117.65
+1422135,P Simran Singh,Middle Overs,0,1,0.0
+1422135,P Simran Singh,Powerplay,35,23,152.17
+1422135,R Tewatia,Death Overs,23,8,287.5
+1422135,S Dhawan,Powerplay,1,2,50.0
+1422135,SM Curran,Middle Overs,3,4,75.0
+1422135,SM Curran,Powerplay,2,4,50.0
+1422135,Shashank Singh,Death Overs,13,6,216.67
+1422135,Shashank Singh,Middle Overs,48,23,208.7
+1422135,Shubman Gill,Death Overs,30,13,230.77
+1422135,Shubman Gill,Middle Overs,39,23,169.57
+1422135,Shubman Gill,Powerplay,20,12,166.67
+1422135,Sikandar Raza,Middle Overs,15,16,93.75
+1422135,V Shankar,Death Overs,2,3,66.67
+1422135,V Shankar,Middle Overs,6,7,85.71
+1422135,WP Saha,Powerplay,11,13,84.62
+1422136,AK Markram,Middle Overs,31,23,134.78
+1422136,AK Markram,Powerplay,19,13,146.15
+1422136,AM Rahane,Middle Overs,19,17,111.76
+1422136,AM Rahane,Powerplay,16,13,123.08
+1422136,Abhishek Sharma,Powerplay,37,12,308.33
+1422136,DJ Mitchell,Death Overs,11,9,122.22
+1422136,DJ Mitchell,Middle Overs,2,2,100.0
+1422136,H Klaasen,Death Overs,8,6,133.33
+1422136,H Klaasen,Middle Overs,2,5,40.0
+1422136,MS Dhoni,Death Overs,1,2,50.0
+1422136,Nithish Kumar Reddy,Death Overs,13,7,185.71
+1422136,Nithish Kumar Reddy,Middle Overs,1,1,100.0
+1422136,R Ravindra,Powerplay,12,9,133.33
+1422136,RA Jadeja,Death Overs,21,13,161.54
+1422136,RA Jadeja,Middle Overs,10,10,100.0
+1422136,RD Gaikwad,Middle Overs,0,1,0.0
+1422136,RD Gaikwad,Powerplay,26,20,130.0
+1422136,S Dube,Middle Overs,45,24,187.5
+1422136,Shahbaz Ahmed,Middle Overs,18,19,94.74
+1422136,TM Head,Middle Overs,5,6,83.33
+1422136,TM Head,Powerplay,26,18,144.44
+1422137,C Green,Death Overs,5,6,83.33
+1422137,Dhruv Jurel,Death Overs,1,2,50.0
+1422137,Dhruv Jurel,Middle Overs,1,1,100.0
+1422137,F du Plessis,Middle Overs,27,19,142.11
+1422137,F du Plessis,Powerplay,17,14,121.43
+1422137,GJ Maxwell,Middle Overs,1,3,33.33
+1422137,JC Buttler,Death Overs,16,11,145.45
+1422137,JC Buttler,Middle Overs,44,24,183.33
+1422137,JC Buttler,Powerplay,40,23,173.91
+1422137,R Parag,Middle Overs,4,4,100.0
+1422137,SO Hetmyer,Death Overs,11,6,183.33
+1422137,SV Samson,Middle Overs,47,25,188.0
+1422137,SV Samson,Powerplay,22,17,129.41
+1422137,Saurav Chauhan,Death Overs,7,4,175.0
+1422137,Saurav Chauhan,Middle Overs,2,2,100.0
+1422137,V Kohli,Death Overs,26,14,185.71
+1422137,V Kohli,Middle Overs,52,30,173.33
+1422137,V Kohli,Powerplay,35,28,125.0
+1422137,YBK Jaiswal,Powerplay,0,2,0.0
+1422138,AR Patel,Death Overs,8,7,114.29
+1422138,Abishek Porel,Middle Overs,30,22,136.36
+1422138,Abishek Porel,Powerplay,11,9,122.22
+1422138,DA Warner,Powerplay,10,8,125.0
+1422138,HH Pandya,Death Overs,7,5,140.0
+1422138,HH Pandya,Middle Overs,32,28,114.29
+1422138,Ishan Kishan,Middle Overs,17,8,212.5
+1422138,Ishan Kishan,Powerplay,25,15,166.67
+1422138,JA Richardson,Death Overs,2,2,100.0
+1422138,Kumar Kushagra,Death Overs,0,1,0.0
+1422138,Lalit Yadav,Death Overs,3,4,75.0
+1422138,PP Shaw,Middle Overs,35,15,233.33
+1422138,PP Shaw,Powerplay,31,25,124.0
+1422138,R Shepherd,Death Overs,39,10,390.0
+1422138,RG Sharma,Powerplay,49,27,181.48
+1422138,RR Pant,Middle Overs,1,3,33.33
+1422138,SA Yadav,Middle Overs,0,2,0.0
+1422138,T Stubbs,Death Overs,38,11,345.45
+1422138,T Stubbs,Middle Overs,33,14,235.71
+1422138,TH David,Death Overs,32,10,320.0
+1422138,TH David,Middle Overs,13,11,118.18
+1422138,Tilak Varma,Middle Overs,6,5,120.0
+1422139,A Badoni,Death Overs,13,8,162.5
+1422139,A Badoni,Middle Overs,7,3,233.33
+1422139,B Sai Sudharsan,Middle Overs,1,2,50.0
+1422139,B Sai Sudharsan,Powerplay,30,21,142.86
+1422139,BR Sharath,Middle Overs,2,5,40.0
+1422139,D Padikkal,Powerplay,7,7,100.0
+1422139,DG Nalkande,Middle Overs,12,11,109.09
+1422139,KH Pandya,Death Overs,2,2,100.0
+1422139,KL Rahul,Middle Overs,17,15,113.33
+1422139,KL Rahul,Powerplay,16,16,100.0
+1422139,KS Williamson,Middle Overs,0,2,0.0
+1422139,KS Williamson,Powerplay,1,3,33.33
+1422139,MP Stoinis,Middle Overs,37,28,132.14
+1422139,MP Stoinis,Powerplay,21,15,140.0
+1422139,N Pooran,Death Overs,27,14,192.86
+1422139,N Pooran,Middle Overs,5,8,62.5
+1422139,Noor Ahmad,Death Overs,4,2,200.0
+1422139,Q de Kock,Powerplay,6,4,150.0
+1422139,R Tewatia,Death Overs,22,14,157.14
+1422139,R Tewatia,Middle Overs,8,11,72.73
+1422139,Rashid Khan,Middle Overs,0,3,0.0
+1422139,SH Johnson,Death Overs,0,1,0.0
+1422139,Shubman Gill,Powerplay,19,21,90.48
+1422139,UT Yadav,Middle Overs,2,4,50.0
+1422139,V Shankar,Middle Overs,17,17,100.0
+1426260,A Raghuvanshi,Powerplay,24,18,133.33
+1426260,AD Russell,Death Overs,10,10,100.0
+1426260,AS Roy,Death Overs,3,3,100.0
+1426260,DJ Mitchell,Middle Overs,9,10,90.0
+1426260,DJ Mitchell,Powerplay,16,9,177.78
+1426260,MA Starc,Death Overs,0,3,0.0
+1426260,MS Dhoni,Death Overs,1,3,33.33
+1426260,PD Salt,Powerplay,0,1,0.0
+1426260,R Ravindra,Powerplay,15,8,187.5
+1426260,RD Gaikwad,Death Overs,6,3,200.0
+1426260,RD Gaikwad,Middle Overs,28,30,93.33
+1426260,RD Gaikwad,Powerplay,33,25,132.0
+1426260,RK Singh,Death Overs,2,3,66.67
+1426260,RK Singh,Middle Overs,7,11,63.64
+1426260,Ramandeep Singh,Middle Overs,13,12,108.33
+1426260,S Dube,Death Overs,6,4,150.0
+1426260,S Dube,Middle Overs,22,14,157.14
+1426260,SP Narine,Powerplay,27,20,135.0
+1426260,SS Iyer,Death Overs,8,5,160.0
+1426260,SS Iyer,Middle Overs,24,25,96.0
+1426260,SS Iyer,Powerplay,2,2,100.0
+1426260,VG Arora,Death Overs,1,1,100.0
+1426260,VR Iyer,Middle Overs,2,7,28.57
+1426260,VR Iyer,Powerplay,1,1,100.0
+1426261,AK Markram,Powerplay,0,2,0.0
+1426261,Abdul Samad,Death Overs,4,3,133.33
+1426261,Abdul Samad,Middle Overs,21,9,233.33
+1426261,Abhishek Sharma,Powerplay,16,11,145.45
+1426261,Ashutosh Sharma,Death Overs,32,13,246.15
+1426261,Ashutosh Sharma,Middle Overs,1,2,50.0
+1426261,B Kumar,Death Overs,6,8,75.0
+1426261,H Klaasen,Middle Overs,9,9,100.0
+1426261,JD Unadkat,Death Overs,6,1,600.0
+1426261,JM Bairstow,Powerplay,0,3,0.0
+1426261,JM Sharma,Middle Overs,19,11,172.73
+1426261,Nithish Kumar Reddy,Death Overs,0,1,0.0
+1426261,Nithish Kumar Reddy,Middle Overs,61,30,203.33
+1426261,Nithish Kumar Reddy,Powerplay,3,6,50.0
+1426261,P Simran Singh,Powerplay,4,6,66.67
+1426261,PJ Cummins,Death Overs,3,4,75.0
+1426261,RA Tripathi,Middle Overs,7,6,116.67
+1426261,RA Tripathi,Powerplay,4,8,50.0
+1426261,S Dhawan,Powerplay,14,16,87.5
+1426261,SM Curran,Middle Overs,16,10,160.0
+1426261,SM Curran,Powerplay,13,12,108.33
+1426261,Shahbaz Ahmed,Death Overs,14,7,200.0
+1426261,Shashank Singh,Death Overs,27,11,245.45
+1426261,Shashank Singh,Middle Overs,19,14,135.71
+1426261,Sikandar Raza,Middle Overs,20,17,117.65
+1426261,Sikandar Raza,Powerplay,8,5,160.0
+1426261,TM Head,Powerplay,21,15,140.0
+1426262,A Manohar,Middle Overs,1,2,50.0
+1426262,B Sai Sudharsan,Middle Overs,11,6,183.33
+1426262,B Sai Sudharsan,Powerplay,24,23,104.35
+1426262,JC Buttler,Powerplay,8,10,80.0
+1426262,M Shahrukh Khan,Death Overs,13,6,216.67
+1426262,M Shahrukh Khan,Middle Overs,1,2,50.0
+1426262,MS Wade,Middle Overs,4,6,66.67
+1426262,R Parag,Death Overs,17,9,188.89
+1426262,R Parag,Middle Overs,54,32,168.75
+1426262,R Parag,Powerplay,5,7,71.43
+1426262,R Tewatia,Death Overs,18,8,225.0
+1426262,R Tewatia,Middle Overs,4,3,133.33
+1426262,Rashid Khan,Death Overs,24,11,218.18
+1426262,SO Hetmyer,Death Overs,13,5,260.0
+1426262,SV Samson,Death Overs,22,10,220.0
+1426262,SV Samson,Middle Overs,35,22,159.09
+1426262,SV Samson,Powerplay,11,6,183.33
+1426262,Shubman Gill,Middle Overs,46,25,184.0
+1426262,Shubman Gill,Powerplay,26,19,136.84
+1426262,V Shankar,Middle Overs,16,10,160.0
+1426262,YBK Jaiswal,Powerplay,24,19,126.32
+1426263,Akash Deep,Death Overs,2,2,100.0
+1426263,F du Plessis,Death Overs,2,3,66.67
+1426263,F du Plessis,Middle Overs,29,19,152.63
+1426263,F du Plessis,Powerplay,30,18,166.67
+1426263,GJ Maxwell,Middle Overs,0,4,0.0
+1426263,HH Pandya,Middle Overs,21,6,350.0
+1426263,Ishan Kishan,Middle Overs,13,8,162.5
+1426263,Ishan Kishan,Powerplay,56,26,215.38
+1426263,KD Karthik,Death Overs,31,9,344.44
+1426263,KD Karthik,Middle Overs,22,14,157.14
+1426263,MK Lomror,Death Overs,0,1,0.0
+1426263,RG Sharma,Middle Overs,12,8,150.0
+1426263,RG Sharma,Powerplay,26,16,162.5
+1426263,RM Patidar,Middle Overs,37,17,217.65
+1426263,RM Patidar,Powerplay,13,9,144.44
+1426263,SA Yadav,Middle Overs,52,19,273.68
+1426263,Saurav Chauhan,Death Overs,9,8,112.5
+1426263,Tilak Varma,Middle Overs,16,10,160.0
+1426263,V Kohli,Powerplay,3,9,33.33
+1426263,Vijaykumar Vyshak,Death Overs,0,1,0.0
+1426263,WG Jacks,Powerplay,8,6,133.33
+1426264,A Badoni,Death Overs,31,16,193.75
+1426264,A Badoni,Middle Overs,24,19,126.32
+1426264,Arshad Khan,Death Overs,12,8,150.0
+1426264,Arshad Khan,Middle Overs,8,8,100.0
+1426264,D Padikkal,Powerplay,3,6,50.0
+1426264,DA Warner,Powerplay,8,9,88.89
+1426264,DJ Hooda,Middle Overs,10,13,76.92
+1426264,J Fraser-McGurk,Middle Overs,38,24,158.33
+1426264,J Fraser-McGurk,Powerplay,17,11,154.55
+1426264,KH Pandya,Middle Overs,3,4,75.0
+1426264,KL Rahul,Middle Overs,8,7,114.29
+1426264,KL Rahul,Powerplay,31,15,206.67
+1426264,MP Stoinis,Middle Overs,1,2,50.0
+1426264,MP Stoinis,Powerplay,7,8,87.5
+1426264,N Pooran,Middle Overs,0,1,0.0
+1426264,PP Shaw,Powerplay,32,22,145.45
+1426264,Q de Kock,Powerplay,19,13,146.15
+1426264,RR Pant,Middle Overs,41,24,170.83
+1426264,SD Hope,Death Overs,7,7,100.0
+1426264,SD Hope,Middle Overs,4,3,133.33
+1426264,T Stubbs,Death Overs,13,6,216.67
+1426264,T Stubbs,Middle Overs,2,3,66.67
+1426265,Ashutosh Sharma,Death Overs,31,16,193.75
+1426265,Atharva Taide,Powerplay,15,12,125.0
+1426265,Dhruv Jurel,Death Overs,0,2,0.0
+1426265,Dhruv Jurel,Middle Overs,6,9,66.67
+1426265,Harpreet Brar,Death Overs,3,3,100.0
+1426265,JM Bairstow,Middle Overs,3,4,75.0
+1426265,JM Bairstow,Powerplay,12,15,80.0
+1426265,JM Sharma,Death Overs,0,1,0.0
+1426265,JM Sharma,Middle Overs,29,23,126.09
+1426265,KA Maharaj,Death Overs,1,2,50.0
+1426265,LS Livingstone,Death Overs,7,5,140.0
+1426265,LS Livingstone,Middle Overs,14,9,155.56
+1426265,P Simran Singh,Powerplay,10,14,71.43
+1426265,R Parag,Death Overs,8,4,200.0
+1426265,R Parag,Middle Overs,15,14,107.14
+1426265,R Powell,Death Overs,11,5,220.0
+1426265,SM Curran,Middle Overs,5,9,55.56
+1426265,SM Curran,Powerplay,1,1,100.0
+1426265,SO Hetmyer,Death Overs,27,10,270.0
+1426265,SV Samson,Middle Overs,18,14,128.57
+1426265,Shashank Singh,Middle Overs,9,9,100.0
+1426265,Tanush Kotian,Middle Overs,5,6,83.33
+1426265,Tanush Kotian,Powerplay,19,25,76.0
+1426265,YBK Jaiswal,Middle Overs,12,11,109.09
+1426265,YBK Jaiswal,Powerplay,27,17,158.82
+1426266,A Badoni,Middle Overs,21,18,116.67
+1426266,A Badoni,Powerplay,8,9,88.89
+1426266,A Raghuvanshi,Powerplay,7,6,116.67
+1426266,Arshad Khan (2),Death Overs,5,4,125.0
+1426266,DJ Hooda,Powerplay,8,10,80.0
+1426266,KH Pandya,Death Overs,4,4,100.0
+1426266,KH Pandya,Middle Overs,3,4,75.0
+1426266,KL Rahul,Middle Overs,14,11,127.27
+1426266,KL Rahul,Powerplay,25,16,156.25
+1426266,MP Stoinis,Middle Overs,10,5,200.0
+1426266,N Pooran,Death Overs,31,16,193.75
+1426266,N Pooran,Middle Overs,14,16,87.5
+1426266,PD Salt,Middle Overs,52,27,192.59
+1426266,PD Salt,Powerplay,37,20,185.0
+1426266,Q de Kock,Powerplay,10,8,125.0
+1426266,SP Narine,Powerplay,6,6,100.0
+1426266,SS Iyer,Middle Overs,32,26,123.08
+1426266,SS Iyer,Powerplay,6,12,50.0
+1426267,AM Rahane,Powerplay,5,8,62.5
+1426267,DJ Mitchell,Death Overs,16,11,145.45
+1426267,DJ Mitchell,Middle Overs,1,3,33.33
+1426267,HH Pandya,Middle Overs,2,6,33.33
+1426267,Ishan Kishan,Middle Overs,0,1,0.0
+1426267,Ishan Kishan,Powerplay,23,14,164.29
+1426267,MS Dhoni,Death Overs,20,4,500.0
+1426267,Mohammad Nabi,Death Overs,4,7,57.14
+1426267,R Ravindra,Middle Overs,7,3,233.33
+1426267,R Ravindra,Powerplay,14,13,107.69
+1426267,R Shepherd,Death Overs,1,2,50.0
+1426267,RD Gaikwad,Middle Overs,38,19,200.0
+1426267,RD Gaikwad,Powerplay,31,21,147.62
+1426267,RG Sharma,Death Overs,27,12,225.0
+1426267,RG Sharma,Middle Overs,31,23,134.78
+1426267,RG Sharma,Powerplay,47,28,167.86
+1426267,S Dube,Death Overs,16,9,177.78
+1426267,S Dube,Middle Overs,50,29,172.41
+1426267,SA Yadav,Middle Overs,0,2,0.0
+1426267,TH David,Death Overs,12,3,400.0
+1426267,TH David,Middle Overs,1,2,50.0
+1426267,Tilak Varma,Middle Overs,31,20,155.0
+1426268,AK Markram,Death Overs,23,11,209.09
+1426268,AK Markram,Middle Overs,9,6,150.0
+1426268,Abdul Samad,Death Overs,37,10,370.0
+1426268,Abhishek Sharma,Middle Overs,9,5,180.0
+1426268,Abhishek Sharma,Powerplay,25,17,147.06
+1426268,Anuj Rawat,Death Overs,20,9,222.22
+1426268,Anuj Rawat,Middle Overs,5,5,100.0
+1426268,F du Plessis,Middle Overs,22,8,275.0
+1426268,F du Plessis,Powerplay,40,20,200.0
+1426268,H Klaasen,Death Overs,7,4,175.0
+1426268,H Klaasen,Middle Overs,60,27,222.22
+1426268,KD Karthik,Death Overs,37,13,284.62
+1426268,KD Karthik,Middle Overs,46,22,209.09
+1426268,MK Lomror,Middle Overs,19,11,172.73
+1426268,RM Patidar,Middle Overs,9,5,180.0
+1426268,Saurav Chauhan,Middle Overs,0,1,0.0
+1426268,TM Head,Middle Overs,33,16,206.25
+1426268,TM Head,Powerplay,69,25,276.0
+1426268,V Kohli,Powerplay,42,20,210.0
+1426268,Vijaykumar Vyshak,Death Overs,1,2,50.0
+1426268,WG Jacks,Middle Overs,5,2,250.0
+1426268,WG Jacks,Powerplay,2,2,100.0
+1426269,A Raghuvanshi,Middle Overs,9,7,128.57
+1426269,A Raghuvanshi,Powerplay,21,11,190.91
+1426269,AD Russell,Death Overs,0,1,0.0
+1426269,AD Russell,Middle Overs,13,9,144.44
+1426269,Dhruv Jurel,Middle Overs,2,4,50.0
+1426269,JC Buttler,Death Overs,40,18,222.22
+1426269,JC Buttler,Middle Overs,44,26,169.23
+1426269,JC Buttler,Powerplay,23,16,143.75
+1426269,PD Salt,Powerplay,10,13,76.92
+1426269,R Ashwin,Middle Overs,8,11,72.73
+1426269,R Parag,Middle Overs,11,4,275.0
+1426269,R Parag,Powerplay,23,10,230.0
+1426269,R Powell,Death Overs,16,5,320.0
+1426269,R Powell,Middle Overs,10,8,125.0
+1426269,RK Singh,Death Overs,20,9,222.22
+1426269,Ramandeep Singh,Death Overs,1,1,100.0
+1426269,SO Hetmyer,Middle Overs,0,1,0.0
+1426269,SP Narine,Death Overs,9,7,128.57
+1426269,SP Narine,Middle Overs,75,31,241.94
+1426269,SP Narine,Powerplay,25,18,138.89
+1426269,SS Iyer,Middle Overs,11,7,157.14
+1426269,SV Samson,Powerplay,12,8,150.0
+1426269,TA Boult,Death Overs,0,1,0.0
+1426269,VR Iyer,Death Overs,8,6,133.33
+1426269,YBK Jaiswal,Powerplay,19,9,211.11
+1426270,A Manohar,Middle Overs,6,5,120.0
+1426270,A Manohar,Powerplay,2,9,22.22
+1426270,Abishek Porel,Powerplay,15,7,214.29
+1426270,B Sai Sudharsan,Powerplay,12,9,133.33
+1426270,DA Miller,Powerplay,2,6,33.33
+1426270,J Fraser-McGurk,Powerplay,20,10,200.0
+1426270,M Shahrukh Khan,Middle Overs,0,1,0.0
+1426270,MM Sharma,Middle Overs,2,14,14.29
+1426270,Noor Ahmad,Death Overs,0,3,0.0
+1426270,Noor Ahmad,Middle Overs,1,4,25.0
+1426270,PP Shaw,Powerplay,7,6,116.67
+1426270,R Tewatia,Middle Overs,5,11,45.45
+1426270,R Tewatia,Powerplay,5,4,125.0
+1426270,RR Pant,Middle Overs,9,5,180.0
+1426270,RR Pant,Powerplay,7,6,116.67
+1426270,Rashid Khan,Death Overs,7,5,140.0
+1426270,Rashid Khan,Middle Overs,24,19,126.32
+1426270,SD Hope,Powerplay,19,10,190.0
+1426270,SH Johnson,Death Overs,1,1,100.0
+1426270,Shubman Gill,Powerplay,8,6,133.33
+1426270,Sumit Kumar,Middle Overs,9,6,150.0
+1426270,Sumit Kumar,Powerplay,0,3,0.0
+1426270,WP Saha,Powerplay,2,10,20.0
+1426271,Ashutosh Sharma,Death Overs,2,3,66.67
+1426271,Ashutosh Sharma,Middle Overs,59,25,236.0
+1426271,HH Pandya,Death Overs,10,6,166.67
+1426271,HV Patel,Death Overs,1,4,25.0
+1426271,Harpreet Brar,Death Overs,5,9,55.56
+1426271,Harpreet Brar,Middle Overs,16,11,145.45
+1426271,Harpreet Singh,Powerplay,13,15,86.67
+1426271,Ishan Kishan,Powerplay,8,8,100.0
+1426271,JM Sharma,Middle Overs,8,8,100.0
+1426271,JM Sharma,Powerplay,1,1,100.0
+1426271,K Rabada,Death Overs,8,3,266.67
+1426271,LS Livingstone,Powerplay,1,2,50.0
+1426271,Mohammad Nabi,Death Overs,0,1,0.0
+1426271,P Simran Singh,Powerplay,0,1,0.0
+1426271,R Shepherd,Death Overs,1,2,50.0
+1426271,RG Sharma,Middle Overs,10,10,100.0
+1426271,RG Sharma,Powerplay,26,15,173.33
+1426271,RR Rossouw,Powerplay,1,3,33.33
+1426271,SA Yadav,Death Overs,0,2,0.0
+1426271,SA Yadav,Middle Overs,54,32,168.75
+1426271,SA Yadav,Powerplay,24,19,126.32
+1426271,SM Curran,Powerplay,6,7,85.71
+1426271,Shashank Singh,Middle Overs,21,12,175.0
+1426271,Shashank Singh,Powerplay,20,13,153.85
+1426271,TH David,Death Overs,14,7,200.0
+1426271,Tilak Varma,Death Overs,11,6,183.33
+1426271,Tilak Varma,Middle Overs,23,12,191.67
+1426272,AM Rahane,Middle Overs,6,5,120.0
+1426272,AM Rahane,Powerplay,30,19,157.89
+1426272,KL Rahul,Death Overs,5,3,166.67
+1426272,KL Rahul,Middle Overs,41,28,146.43
+1426272,KL Rahul,Powerplay,36,22,163.64
+1426272,MM Ali,Death Overs,20,7,285.71
+1426272,MM Ali,Middle Overs,10,13,76.92
+1426272,MP Stoinis,Death Overs,8,7,114.29
+1426272,MS Dhoni,Death Overs,28,9,311.11
+1426272,N Pooran,Death Overs,15,9,166.67
+1426272,N Pooran,Middle Overs,8,3,266.67
+1426272,Q de Kock,Middle Overs,30,23,130.43
+1426272,Q de Kock,Powerplay,24,20,120.0
+1426272,R Ravindra,Powerplay,0,1,0.0
+1426272,RA Jadeja,Death Overs,12,8,150.0
+1426272,RA Jadeja,Middle Overs,35,23,152.17
+1426272,RA Jadeja,Powerplay,10,9,111.11
+1426272,RD Gaikwad,Powerplay,17,13,130.77
+1426272,S Dube,Middle Overs,3,8,37.5
+1426272,Sameer Rizvi,Middle Overs,1,5,20.0
+1426273,A Nortje,Death Overs,0,2,0.0
+1426273,AK Markram,Powerplay,1,3,33.33
+1426273,AR Patel,Death Overs,4,6,66.67
+1426273,AR Patel,Middle Overs,2,2,100.0
+1426273,Abdul Samad,Death Overs,13,8,162.5
+1426273,Abhishek Sharma,Powerplay,46,12,383.33
+1426273,Abishek Porel,Middle Overs,20,6,333.33
+1426273,Abishek Porel,Powerplay,22,16,137.5
+1426273,DA Warner,Powerplay,1,3,33.33
+1426273,H Klaasen,Middle Overs,15,8,187.5
+1426273,J Fraser-McGurk,Powerplay,65,18,361.11
+1426273,Kuldeep Yadav,Death Overs,0,1,0.0
+1426273,Lalit Yadav,Middle Overs,7,8,87.5
+1426273,Mukesh Kumar,Death Overs,0,2,0.0
+1426273,Nithish Kumar Reddy,Death Overs,10,5,200.0
+1426273,Nithish Kumar Reddy,Middle Overs,27,22,122.73
+1426273,PJ Cummins,Death Overs,1,1,100.0
+1426273,PP Shaw,Powerplay,16,5,320.0
+1426273,RR Pant,Death Overs,15,8,187.5
+1426273,RR Pant,Middle Overs,29,27,107.41
+1426273,Shahbaz Ahmed,Death Overs,31,10,310.0
+1426273,Shahbaz Ahmed,Middle Overs,28,19,147.37
+1426273,T Stubbs,Middle Overs,10,11,90.91
+1426273,TM Head,Middle Overs,4,5,80.0
+1426273,TM Head,Powerplay,85,27,314.81
+1426274,A Raghuvanshi,Powerplay,3,4,75.0
+1426274,AD Russell,Death Overs,21,12,175.0
+1426274,AD Russell,Middle Overs,6,8,75.0
+1426274,C Green,Middle Overs,6,4,150.0
+1426274,F du Plessis,Powerplay,7,7,100.0
+1426274,KD Karthik,Death Overs,14,10,140.0
+1426274,KD Karthik,Middle Overs,11,8,137.5
+1426274,KV Sharma,Death Overs,20,7,285.71
+1426274,LH Ferguson,Death Overs,1,1,100.0
+1426274,MK Lomror,Middle Overs,4,3,133.33
+1426274,PD Salt,Powerplay,48,14,342.86
+1426274,RK Singh,Middle Overs,24,16,150.0
+1426274,RM Patidar,Middle Overs,44,17,258.82
+1426274,RM Patidar,Powerplay,8,6,133.33
+1426274,Ramandeep Singh,Death Overs,24,9,266.67
+1426274,SP Narine,Powerplay,10,15,66.67
+1426274,SS Iyer,Death Overs,10,4,250.0
+1426274,SS Iyer,Middle Overs,34,28,121.43
+1426274,SS Iyer,Powerplay,6,4,150.0
+1426274,SS Prabhudessai,Death Overs,4,6,66.67
+1426274,SS Prabhudessai,Middle Overs,20,12,166.67
+1426274,V Kohli,Powerplay,18,7,257.14
+1426274,VR Iyer,Middle Overs,5,3,166.67
+1426274,VR Iyer,Powerplay,11,5,220.0
+1426274,WG Jacks,Middle Overs,14,10,140.0
+1426274,WG Jacks,Powerplay,41,22,186.36
+1426275,Ashutosh Sharma,Middle Overs,3,8,37.5
+1426275,Azmatullah Omarzai,Middle Overs,13,10,130.0
+1426275,B Sai Sudharsan,Middle Overs,23,25,92.0
+1426275,B Sai Sudharsan,Powerplay,8,9,88.89
+1426275,DA Miller,Middle Overs,4,6,66.67
+1426275,HV Patel,Death Overs,0,1,0.0
+1426275,Harpreet Brar,Death Overs,24,10,240.0
+1426275,Harpreet Brar,Middle Overs,5,2,250.0
+1426275,Harpreet Singh,Death Overs,8,12,66.67
+1426275,Harpreet Singh,Middle Overs,6,7,85.71
+1426275,JM Sharma,Middle Overs,13,12,108.33
+1426275,K Rabada,Death Overs,1,1,100.0
+1426275,LS Livingstone,Middle Overs,6,9,66.67
+1426275,M Shahrukh Khan,Death Overs,7,3,233.33
+1426275,M Shahrukh Khan,Middle Overs,1,1,100.0
+1426275,P Simran Singh,Powerplay,35,21,166.67
+1426275,R Tewatia,Death Overs,31,13,238.46
+1426275,R Tewatia,Middle Overs,5,5,100.0
+1426275,RR Rossouw,Powerplay,9,7,128.57
+1426275,Rashid Khan,Death Overs,3,3,100.0
+1426275,SM Curran,Middle Overs,3,4,75.0
+1426275,SM Curran,Powerplay,17,15,113.33
+1426275,Shashank Singh,Middle Overs,8,12,66.67
+1426275,Shubman Gill,Middle Overs,5,7,71.43
+1426275,Shubman Gill,Powerplay,30,22,136.36
+1426275,WP Saha,Powerplay,13,11,118.18
+1426276,G Coetzee,Death Overs,0,1,0.0
+1426276,HH Pandya,Death Overs,10,10,100.0
+1426276,Ishan Kishan,Powerplay,0,3,0.0
+1426276,JC Buttler,Middle Overs,5,5,100.0
+1426276,JC Buttler,Powerplay,30,20,150.0
+1426276,JJ Bumrah,Death Overs,2,1,200.0
+1426276,Mohammad Nabi,Middle Overs,1,2,50.0
+1426276,Mohammad Nabi,Powerplay,22,15,146.67
+1426276,N Wadhera,Death Overs,0,1,0.0
+1426276,N Wadhera,Middle Overs,49,23,213.04
+1426276,PP Chawla,Death Overs,1,1,100.0
+1426276,RG Sharma,Powerplay,6,5,120.0
+1426276,SA Yadav,Powerplay,10,8,125.0
+1426276,SV Samson,Death Overs,14,10,140.0
+1426276,SV Samson,Middle Overs,24,18,133.33
+1426276,TH David,Death Overs,3,5,60.0
+1426276,Tilak Varma,Death Overs,9,5,180.0
+1426276,Tilak Varma,Middle Overs,48,29,165.52
+1426276,Tilak Varma,Powerplay,8,11,72.73
+1426276,YBK Jaiswal,Death Overs,9,6,150.0
+1426276,YBK Jaiswal,Middle Overs,59,32,184.38
+1426276,YBK Jaiswal,Powerplay,36,22,163.64
+1426277,AM Rahane,Powerplay,1,3,33.33
+1426277,D Padikkal,Middle Overs,8,12,66.67
+1426277,D Padikkal,Powerplay,5,7,71.43
+1426277,DJ Hooda,Death Overs,17,6,283.33
+1426277,DJ Mitchell,Powerplay,11,10,110.0
+1426277,KL Rahul,Powerplay,16,14,114.29
+1426277,MP Stoinis,Death Overs,37,15,246.67
+1426277,MP Stoinis,Middle Overs,58,30,193.33
+1426277,MP Stoinis,Powerplay,29,18,161.11
+1426277,MS Dhoni,Death Overs,4,1,400.0
+1426277,N Pooran,Death Overs,0,1,0.0
+1426277,N Pooran,Middle Overs,34,14,242.86
+1426277,Q de Kock,Powerplay,0,3,0.0
+1426277,RA Jadeja,Middle Overs,11,12,91.67
+1426277,RA Jadeja,Powerplay,5,7,71.43
+1426277,RD Gaikwad,Death Overs,22,11,200.0
+1426277,RD Gaikwad,Middle Overs,47,27,174.07
+1426277,RD Gaikwad,Powerplay,39,22,177.27
+1426277,S Dube,Death Overs,29,12,241.67
+1426277,S Dube,Middle Overs,37,15,246.67
+1426278,AR Patel,Death Overs,13,4,325.0
+1426278,AR Patel,Middle Overs,45,27,166.67
+1426278,AR Patel,Powerplay,8,12,66.67
+1426278,Azmatullah Omarzai,Middle Overs,1,2,50.0
+1426278,B Sai Sudharsan,Middle Overs,37,22,168.18
+1426278,B Sai Sudharsan,Powerplay,28,17,164.71
+1426278,DA Miller,Death Overs,28,8,350.0
+1426278,DA Miller,Middle Overs,27,15,180.0
+1426278,J Fraser-McGurk,Powerplay,23,14,164.29
+1426278,M Shahrukh Khan,Middle Overs,8,5,160.0
+1426278,PP Shaw,Powerplay,11,7,157.14
+1426278,R Sai Kishore,Death Overs,13,6,216.67
+1426278,R Tewatia,Middle Overs,4,5,80.0
+1426278,RR Pant,Death Overs,41,13,315.38
+1426278,RR Pant,Middle Overs,47,27,174.07
+1426278,RR Pant,Powerplay,0,3,0.0
+1426278,Rashid Khan,Death Overs,21,11,190.91
+1426278,SD Hope,Powerplay,5,6,83.33
+1426278,Shubman Gill,Powerplay,6,5,120.0
+1426278,T Stubbs,Death Overs,26,7,371.43
+1426278,WP Saha,Middle Overs,3,5,60.0
+1426278,WP Saha,Powerplay,36,20,180.0
+1426279,AK Markram,Powerplay,7,8,87.5
+1426279,Abdul Samad,Middle Overs,10,6,166.67
+1426279,Abhishek Sharma,Powerplay,31,13,238.46
+1426279,B Kumar,Middle Overs,13,13,100.0
+1426279,C Green,Death Overs,22,11,200.0
+1426279,C Green,Middle Overs,15,9,166.67
+1426279,F du Plessis,Powerplay,25,12,208.33
+1426279,H Klaasen,Powerplay,7,3,233.33
+1426279,JD Unadkat,Death Overs,8,9,88.89
+1426279,JD Unadkat,Middle Overs,0,1,0.0
+1426279,KD Karthik,Death Overs,11,6,183.33
+1426279,MK Lomror,Death Overs,0,1,0.0
+1426279,MK Lomror,Middle Overs,7,3,233.33
+1426279,Nithish Kumar Reddy,Middle Overs,0,2,0.0
+1426279,Nithish Kumar Reddy,Powerplay,13,11,118.18
+1426279,PJ Cummins,Middle Overs,31,15,206.67
+1426279,RM Patidar,Middle Overs,50,20,250.0
+1426279,Shahbaz Ahmed,Death Overs,18,15,120.0
+1426279,Shahbaz Ahmed,Middle Overs,16,17,94.12
+1426279,Shahbaz Ahmed,Powerplay,6,5,120.0
+1426279,Swapnil Singh,Death Overs,12,6,200.0
+1426279,TM Head,Powerplay,1,3,33.33
+1426279,V Kohli,Middle Overs,17,22,77.27
+1426279,V Kohli,Powerplay,34,21,161.9
+1426279,WG Jacks,Powerplay,6,9,66.67
+1426280,AD Russell,Middle Overs,24,12,200.0
+1426280,JM Bairstow,Death Overs,8,3,266.67
+1426280,JM Bairstow,Middle Overs,63,27,233.33
+1426280,JM Bairstow,Powerplay,37,18,205.56
+1426280,P Simran Singh,Powerplay,54,20,270.0
+1426280,PD Salt,Middle Overs,39,15,260.0
+1426280,PD Salt,Powerplay,36,22,163.64
+1426280,RK Singh,Death Overs,5,4,125.0
+1426280,RR Rossouw,Middle Overs,26,12,216.67
+1426280,RR Rossouw,Powerplay,0,4,0.0
+1426280,Ramandeep Singh,Death Overs,6,3,200.0
+1426280,SP Narine,Middle Overs,27,12,225.0
+1426280,SP Narine,Powerplay,44,20,220.0
+1426280,SS Iyer,Death Overs,25,8,312.5
+1426280,SS Iyer,Middle Overs,3,2,150.0
+1426280,Shashank Singh,Death Overs,43,13,330.77
+1426280,Shashank Singh,Middle Overs,25,15,166.67
+1426280,VR Iyer,Death Overs,17,9,188.89
+1426280,VR Iyer,Middle Overs,22,14,157.14
+1426281,AR Patel,Death Overs,11,6,183.33
+1426281,Abishek Porel,Middle Overs,10,9,111.11
+1426281,Abishek Porel,Powerplay,26,18,144.44
+1426281,HH Pandya,Middle Overs,43,21,204.76
+1426281,HH Pandya,Powerplay,3,3,100.0
+1426281,Ishan Kishan,Powerplay,20,14,142.86
+1426281,J Fraser-McGurk,Middle Overs,0,2,0.0
+1426281,J Fraser-McGurk,Powerplay,84,25,336.0
+1426281,L Wood,Death Overs,9,3,300.0
+1426281,Mohammad Nabi,Death Overs,7,4,175.0
+1426281,N Wadhera,Middle Overs,4,2,200.0
+1426281,PP Chawla,Death Overs,10,4,250.0
+1426281,RG Sharma,Powerplay,8,8,100.0
+1426281,RR Pant,Death Overs,2,3,66.67
+1426281,RR Pant,Middle Overs,27,16,168.75
+1426281,SA Yadav,Powerplay,26,13,200.0
+1426281,SD Hope,Middle Overs,41,17,241.18
+1426281,T Stubbs,Death Overs,42,15,280.0
+1426281,T Stubbs,Middle Overs,6,10,60.0
+1426281,TH David,Death Overs,19,7,271.43
+1426281,TH David,Middle Overs,18,10,180.0
+1426281,Tilak Varma,Death Overs,12,6,200.0
+1426281,Tilak Varma,Middle Overs,46,21,219.05
+1426281,Tilak Varma,Powerplay,5,5,100.0
+1426282,A Badoni,Death Overs,15,10,150.0
+1426282,A Badoni,Middle Overs,3,3,100.0
+1426282,DJ Hooda,Middle Overs,29,17,170.59
+1426282,DJ Hooda,Powerplay,21,14,150.0
+1426282,Dhruv Jurel,Death Overs,12,9,133.33
+1426282,Dhruv Jurel,Middle Overs,40,25,160.0
+1426282,JC Buttler,Powerplay,34,18,188.89
+1426282,KH Pandya,Death Overs,15,11,136.36
+1426282,KL Rahul,Death Overs,3,3,100.0
+1426282,KL Rahul,Middle Overs,48,24,200.0
+1426282,KL Rahul,Powerplay,25,21,119.05
+1426282,MP Stoinis,Powerplay,0,4,0.0
+1426282,N Pooran,Middle Overs,11,11,100.0
+1426282,Q de Kock,Powerplay,8,3,266.67
+1426282,R Parag,Middle Overs,12,7,171.43
+1426282,R Parag,Powerplay,2,4,50.0
+1426282,SV Samson,Death Overs,27,9,300.0
+1426282,SV Samson,Middle Overs,43,22,195.45
+1426282,SV Samson,Powerplay,1,2,50.0
+1426282,YBK Jaiswal,Powerplay,24,18,133.33
+1426283,B Sai Sudharsan,Death Overs,26,11,236.36
+1426283,B Sai Sudharsan,Middle Overs,39,21,185.71
+1426283,B Sai Sudharsan,Powerplay,19,17,111.76
+1426283,DA Miller,Death Overs,22,14,157.14
+1426283,DA Miller,Middle Overs,4,5,80.0
+1426283,F du Plessis,Powerplay,24,12,200.0
+1426283,M Shahrukh Khan,Middle Overs,56,28,200.0
+1426283,M Shahrukh Khan,Powerplay,2,2,100.0
+1426283,Shubman Gill,Powerplay,16,19,84.21
+1426283,V Kohli,Middle Overs,37,23,160.87
+1426283,V Kohli,Powerplay,33,21,157.14
+1426283,WG Jacks,Middle Overs,90,32,281.25
+1426283,WG Jacks,Powerplay,10,9,111.11
+1426283,WP Saha,Powerplay,5,4,125.0
+1426284,AK Markram,Middle Overs,11,10,110.0
+1426284,AK Markram,Powerplay,21,16,131.25
+1426284,AM Rahane,Powerplay,9,12,75.0
+1426284,Abdul Samad,Death Overs,0,1,0.0
+1426284,Abdul Samad,Middle Overs,19,17,111.76
+1426284,Abhishek Sharma,Powerplay,15,9,166.67
+1426284,Anmolpreet Singh,Powerplay,0,1,0.0
+1426284,B Kumar,Death Overs,4,3,133.33
+1426284,DJ Mitchell,Middle Overs,41,22,186.36
+1426284,DJ Mitchell,Powerplay,11,10,110.0
+1426284,H Klaasen,Middle Overs,20,21,95.24
+1426284,JD Unadkat,Death Overs,1,2,50.0
+1426284,MS Dhoni,Death Overs,5,2,250.0
+1426284,Nithish Kumar Reddy,Middle Overs,5,6,83.33
+1426284,Nithish Kumar Reddy,Powerplay,10,9,111.11
+1426284,PJ Cummins,Death Overs,5,7,71.43
+1426284,RD Gaikwad,Death Overs,9,8,112.5
+1426284,RD Gaikwad,Middle Overs,52,26,200.0
+1426284,RD Gaikwad,Powerplay,37,20,185.0
+1426284,S Dube,Death Overs,35,14,250.0
+1426284,S Dube,Middle Overs,4,6,66.67
+1426284,Shahbaz Ahmed,Death Overs,6,4,150.0
+1426284,Shahbaz Ahmed,Middle Overs,1,1,100.0
+1426284,TM Head,Powerplay,13,7,185.71
+1426285,AR Patel,Middle Overs,15,19,78.95
+1426285,AR Patel,Powerplay,0,2,0.0
+1426285,Abishek Porel,Powerplay,18,15,120.0
+1426285,J Fraser-McGurk,Powerplay,12,7,171.43
+1426285,Kuldeep Yadav,Death Overs,15,17,88.24
+1426285,Kuldeep Yadav,Middle Overs,20,9,222.22
+1426285,Kumar Kushagra,Middle Overs,1,3,33.33
+1426285,LB Williams,Death Overs,1,2,50.0
+1426285,PD Salt,Middle Overs,7,3,233.33
+1426285,PD Salt,Powerplay,61,30,203.33
+1426285,PP Shaw,Powerplay,13,7,185.71
+1426285,RK Singh,Middle Overs,7,8,87.5
+1426285,RK Singh,Powerplay,4,3,133.33
+1426285,RR Pant,Middle Overs,13,11,118.18
+1426285,RR Pant,Powerplay,14,9,155.56
+1426285,Rasikh Salam,Death Overs,6,5,120.0
+1426285,Rasikh Salam,Middle Overs,2,5,40.0
+1426285,SD Hope,Powerplay,6,3,200.0
+1426285,SP Narine,Powerplay,15,10,150.0
+1426285,SS Iyer,Middle Overs,33,23,143.48
+1426285,T Stubbs,Middle Overs,4,7,57.14
+1426285,VR Iyer,Death Overs,6,3,200.0
+1426285,VR Iyer,Middle Overs,20,20,100.0
+1426286,A Badoni,Death Overs,6,6,100.0
+1426286,AA Kulkarni,Powerplay,0,1,0.0
+1426286,AJ Turner,Death Overs,1,4,25.0
+1426286,AJ Turner,Middle Overs,4,5,80.0
+1426286,DJ Hooda,Middle Overs,18,18,100.0
+1426286,G Coetzee,Death Overs,1,2,50.0
+1426286,HH Pandya,Powerplay,0,1,0.0
+1426286,Ishan Kishan,Middle Overs,26,24,108.33
+1426286,Ishan Kishan,Powerplay,6,12,50.0
+1426286,KH Pandya,Death Overs,1,1,100.0
+1426286,KL Rahul,Middle Overs,2,2,100.0
+1426286,KL Rahul,Powerplay,26,20,130.0
+1426286,MP Stoinis,Middle Overs,33,24,137.5
+1426286,MP Stoinis,Powerplay,29,21,138.1
+1426286,Mohammad Nabi,Death Overs,1,2,50.0
+1426286,N Pooran,Death Overs,10,9,111.11
+1426286,N Pooran,Middle Overs,4,5,80.0
+1426286,N Wadhera,Death Overs,3,6,50.0
+1426286,N Wadhera,Middle Overs,38,27,140.74
+1426286,N Wadhera,Powerplay,5,8,62.5
+1426286,RG Sharma,Powerplay,4,5,80.0
+1426286,SA Yadav,Powerplay,10,6,166.67
+1426286,TH David,Death Overs,31,15,206.67
+1426286,TH David,Middle Overs,4,3,133.33
+1426286,Tilak Varma,Powerplay,7,11,63.64
+1426287,AM Rahane,Middle Overs,2,5,40.0
+1426287,AM Rahane,Powerplay,27,19,142.11
+1426287,DJ Mitchell,Death Overs,1,1,100.0
+1426287,JM Bairstow,Middle Overs,17,8,212.5
+1426287,JM Bairstow,Powerplay,29,22,131.82
+1426287,MM Ali,Death Overs,13,7,185.71
+1426287,MM Ali,Middle Overs,2,2,100.0
+1426287,MS Dhoni,Death Overs,14,11,127.27
+1426287,P Simran Singh,Powerplay,13,10,130.0
+1426287,RA Jadeja,Middle Overs,2,4,50.0
+1426287,RD Gaikwad,Death Overs,17,6,283.33
+1426287,RD Gaikwad,Middle Overs,17,19,89.47
+1426287,RD Gaikwad,Powerplay,28,23,121.74
+1426287,RR Rossouw,Middle Overs,24,13,184.62
+1426287,RR Rossouw,Powerplay,19,10,190.0
+1426287,S Dube,Middle Overs,0,1,0.0
+1426287,SM Curran,Death Overs,8,9,88.89
+1426287,SM Curran,Middle Overs,18,11,163.64
+1426287,Sameer Rizvi,Middle Overs,21,23,91.3
+1426287,Shashank Singh,Death Overs,3,3,100.0
+1426287,Shashank Singh,Middle Overs,22,23,95.65
+1426288,Abhishek Sharma,Powerplay,12,10,120.0
+1426288,Anmolpreet Singh,Powerplay,5,5,100.0
+1426288,Dhruv Jurel,Death Overs,1,3,33.33
+1426288,H Klaasen,Death Overs,41,16,256.25
+1426288,H Klaasen,Middle Overs,1,3,33.33
+1426288,JC Buttler,Powerplay,0,1,0.0
+1426288,Nithish Kumar Reddy,Death Overs,14,8,175.0
+1426288,Nithish Kumar Reddy,Middle Overs,60,28,214.29
+1426288,Nithish Kumar Reddy,Powerplay,2,6,33.33
+1426288,R Ashwin,Death Overs,2,2,100.0
+1426288,R Parag,Middle Overs,48,30,160.0
+1426288,R Parag,Powerplay,29,19,152.63
+1426288,R Powell,Death Overs,26,14,185.71
+1426288,R Powell,Middle Overs,1,1,100.0
+1426288,SO Hetmyer,Death Overs,7,5,140.0
+1426288,SO Hetmyer,Middle Overs,6,4,150.0
+1426288,SV Samson,Powerplay,0,3,0.0
+1426288,TM Head,Middle Overs,34,23,147.83
+1426288,TM Head,Powerplay,24,21,114.29
+1426288,YBK Jaiswal,Middle Overs,31,19,163.16
+1426288,YBK Jaiswal,Powerplay,36,21,171.43
+1426289,A Raghuvanshi,Powerplay,13,6,216.67
+1426289,AD Russell,Death Overs,7,2,350.0
+1426289,G Coetzee,Death Overs,7,6,116.67
+1426289,G Coetzee,Middle Overs,1,1,100.0
+1426289,HH Pandya,Middle Overs,1,3,33.33
+1426289,Ishan Kishan,Powerplay,13,7,185.71
+1426289,JJ Bumrah,Death Overs,1,1,100.0
+1426289,MA Starc,Death Overs,0,2,0.0
+1426289,MK Pandey,Death Overs,6,2,300.0
+1426289,MK Pandey,Middle Overs,35,28,125.0
+1426289,MK Pandey,Powerplay,1,1,100.0
+1426289,N Wadhera,Middle Overs,6,11,54.55
+1426289,Naman Dhir,Powerplay,11,11,100.0
+1426289,PD Salt,Powerplay,5,3,166.67
+1426289,PP Chawla,Death Overs,0,1,0.0
+1426289,RG Sharma,Powerplay,11,12,91.67
+1426289,RK Singh,Powerplay,9,8,112.5
+1426289,Ramandeep Singh,Death Overs,2,4,50.0
+1426289,SA Yadav,Middle Overs,47,25,188.0
+1426289,SA Yadav,Powerplay,9,10,90.0
+1426289,SP Narine,Powerplay,8,8,100.0
+1426289,SS Iyer,Powerplay,6,4,150.0
+1426289,TH David,Death Overs,11,9,122.22
+1426289,TH David,Middle Overs,13,11,118.18
+1426289,Tilak Varma,Middle Overs,3,4,75.0
+1426289,Tilak Varma,Powerplay,1,2,50.0
+1426289,VR Iyer,Death Overs,19,13,146.15
+1426289,VR Iyer,Middle Overs,36,27,133.33
+1426289,VR Iyer,Powerplay,15,12,125.0
+1426290,B Sai Sudharsan,Powerplay,6,14,42.86
+1426290,C Green,Middle Overs,1,2,50.0
+1426290,DA Miller,Middle Overs,25,16,156.25
+1426290,DA Miller,Powerplay,5,4,125.0
+1426290,F du Plessis,Powerplay,64,23,278.26
+1426290,GJ Maxwell,Middle Overs,4,3,133.33
+1426290,KD Karthik,Middle Overs,21,12,175.0
+1426290,M Shahrukh Khan,Middle Overs,21,14,150.0
+1426290,M Shahrukh Khan,Powerplay,16,10,160.0
+1426290,MJ Suthar,Death Overs,1,2,50.0
+1426290,MM Sharma,Death Overs,0,1,0.0
+1426290,R Tewatia,Death Overs,6,4,150.0
+1426290,R Tewatia,Middle Overs,29,17,170.59
+1426290,RM Patidar,Middle Overs,1,2,50.0
+1426290,RM Patidar,Powerplay,1,1,100.0
+1426290,Rashid Khan,Death Overs,8,7,114.29
+1426290,Rashid Khan,Middle Overs,10,7,142.86
+1426290,Shubman Gill,Powerplay,2,7,28.57
+1426290,Swapnil Singh,Middle Overs,15,9,166.67
+1426290,V Kohli,Middle Overs,8,12,66.67
+1426290,V Kohli,Powerplay,34,15,226.67
+1426290,V Shankar,Death Overs,10,7,142.86
+1426290,WG Jacks,Powerplay,1,3,33.33
+1426290,WP Saha,Powerplay,1,7,14.29
+1426291,AM Rahane,Powerplay,9,7,128.57
+1426291,Ashutosh Sharma,Middle Overs,3,10,30.0
+1426291,DJ Mitchell,Middle Overs,3,4,75.0
+1426291,DJ Mitchell,Powerplay,27,15,180.0
+1426291,HV Patel,Middle Overs,12,13,92.31
+1426291,Harpreet Brar,Death Overs,16,11,145.45
+1426291,Harpreet Brar,Middle Overs,1,2,50.0
+1426291,JM Bairstow,Powerplay,7,6,116.67
+1426291,JM Sharma,Middle Overs,0,1,0.0
+1426291,K Rabada,Death Overs,11,10,110.0
+1426291,MJ Santner,Middle Overs,11,11,100.0
+1426291,MM Ali,Middle Overs,17,20,85.0
+1426291,MS Dhoni,Death Overs,0,1,0.0
+1426291,P Simran Singh,Middle Overs,5,6,83.33
+1426291,P Simran Singh,Powerplay,25,17,147.06
+1426291,RA Jadeja,Death Overs,22,9,244.44
+1426291,RA Jadeja,Middle Overs,21,17,123.53
+1426291,RD Chahar,Death Overs,1,3,33.33
+1426291,RD Chahar,Middle Overs,15,7,214.29
+1426291,RD Gaikwad,Middle Overs,0,1,0.0
+1426291,RD Gaikwad,Powerplay,32,20,160.0
+1426291,RJ Gleeson,Death Overs,2,2,100.0
+1426291,RR Rossouw,Powerplay,0,3,0.0
+1426291,S Dube,Middle Overs,0,1,0.0
+1426291,SM Curran,Middle Overs,7,11,63.64
+1426291,SN Thakur,Death Overs,17,11,154.55
+1426291,Shashank Singh,Middle Overs,5,4,125.0
+1426291,Shashank Singh,Powerplay,22,16,137.5
+1426291,TU Deshpande,Death Overs,0,1,0.0
+1426292,A Badoni,Middle Overs,15,12,125.0
+1426292,A Raghuvanshi,Middle Overs,24,18,133.33
+1426292,A Raghuvanshi,Powerplay,8,8,100.0
+1426292,AA Kulkarni,Powerplay,9,7,128.57
+1426292,AD Russell,Middle Overs,12,8,150.0
+1426292,AJ Turner,Middle Overs,16,9,177.78
+1426292,DJ Hooda,Middle Overs,5,3,166.67
+1426292,KH Pandya,Middle Overs,5,6,83.33
+1426292,KL Rahul,Middle Overs,4,2,200.0
+1426292,KL Rahul,Powerplay,21,19,110.53
+1426292,MP Stoinis,Middle Overs,4,5,80.0
+1426292,MP Stoinis,Powerplay,32,16,200.0
+1426292,N Pooran,Middle Overs,10,8,125.0
+1426292,PD Salt,Powerplay,32,14,228.57
+1426292,RK Singh,Death Overs,7,5,140.0
+1426292,RK Singh,Middle Overs,9,6,150.0
+1426292,Ramandeep Singh,Death Overs,25,6,416.67
+1426292,Ravi Bishnoi,Death Overs,0,1,0.0
+1426292,Ravi Bishnoi,Middle Overs,2,2,100.0
+1426292,SP Narine,Middle Overs,41,19,215.79
+1426292,SP Narine,Powerplay,40,20,200.0
+1426292,SS Iyer,Death Overs,21,12,175.0
+1426292,SS Iyer,Middle Overs,2,3,66.67
+1426292,VR Iyer,Death Overs,1,1,100.0
+1426292,Yudhvir Singh,Middle Overs,7,7,100.0
+1426293,Abdul Samad,Death Overs,1,2,50.0
+1426293,Abdul Samad,Middle Overs,2,2,100.0
+1426293,Abhishek Sharma,Powerplay,11,16,68.75
+1426293,H Klaasen,Middle Overs,2,4,50.0
+1426293,Ishan Kishan,Powerplay,9,7,128.57
+1426293,M Jansen,Middle Overs,17,12,141.67
+1426293,MA Agarwal,Middle Overs,0,2,0.0
+1426293,MA Agarwal,Powerplay,5,4,125.0
+1426293,Naman Dhir,Powerplay,0,9,0.0
+1426293,Nithish Kumar Reddy,Middle Overs,20,15,133.33
+1426293,PJ Cummins,Death Overs,34,16,212.5
+1426293,PJ Cummins,Middle Overs,1,1,100.0
+1426293,RG Sharma,Powerplay,4,5,80.0
+1426293,SA Yadav,Death Overs,21,5,420.0
+1426293,SA Yadav,Middle Overs,49,32,153.12
+1426293,SA Yadav,Powerplay,32,14,228.57
+1426293,Sanvir Singh,Death Overs,8,7,114.29
+1426293,Shahbaz Ahmed,Middle Overs,10,12,83.33
+1426293,TM Head,Middle Overs,4,6,66.67
+1426293,TM Head,Powerplay,44,24,183.33
+1426293,Tilak Varma,Death Overs,3,3,100.0
+1426293,Tilak Varma,Middle Overs,24,22,109.09
+1426293,Tilak Varma,Powerplay,10,7,142.86
+1426294,AR Patel,Middle Overs,9,6,150.0
+1426294,AR Patel,Powerplay,6,4,150.0
+1426294,Abishek Porel,Middle Overs,38,19,200.0
+1426294,Abishek Porel,Powerplay,27,17,158.82
+1426294,Avesh Khan,Death Overs,7,3,233.33
+1426294,D Ferreira,Death Overs,1,3,33.33
+1426294,Gulbadin Naib,Death Overs,8,8,100.0
+1426294,Gulbadin Naib,Middle Overs,11,7,157.14
+1426294,J Fraser-McGurk,Powerplay,50,20,250.0
+1426294,JC Buttler,Powerplay,19,17,111.76
+1426294,Kuldeep Yadav,Death Overs,5,2,250.0
+1426294,R Ashwin,Death Overs,2,3,66.67
+1426294,R Parag,Middle Overs,26,18,144.44
+1426294,R Parag,Powerplay,1,4,25.0
+1426294,R Powell,Death Overs,9,8,112.5
+1426294,R Powell,Middle Overs,4,2,200.0
+1426294,RR Pant,Middle Overs,15,13,115.38
+1426294,Rasikh Salam,Death Overs,9,3,300.0
+1426294,SB Dubey,Death Overs,10,4,250.0
+1426294,SB Dubey,Middle Overs,15,8,187.5
+1426294,SD Hope,Powerplay,1,1,100.0
+1426294,SV Samson,Middle Overs,43,27,159.26
+1426294,SV Samson,Powerplay,43,19,226.32
+1426294,T Stubbs,Death Overs,35,11,318.18
+1426294,T Stubbs,Middle Overs,6,9,66.67
+1426294,TA Boult,Death Overs,2,3,66.67
+1426294,YBK Jaiswal,Powerplay,4,2,200.0
+1426295,A Badoni,Death Overs,29,14,207.14
+1426295,A Badoni,Middle Overs,26,16,162.5
+1426295,Abhishek Sharma,Middle Overs,18,7,257.14
+1426295,Abhishek Sharma,Powerplay,57,21,271.43
+1426295,KH Pandya,Middle Overs,20,14,142.86
+1426295,KH Pandya,Powerplay,4,7,57.14
+1426295,KL Rahul,Middle Overs,9,8,112.5
+1426295,KL Rahul,Powerplay,20,25,80.0
+1426295,MP Stoinis,Powerplay,3,5,60.0
+1426295,N Pooran,Death Overs,23,10,230.0
+1426295,N Pooran,Middle Overs,25,16,156.25
+1426295,Q de Kock,Powerplay,2,5,40.0
+1426295,TM Head,Middle Overs,23,9,255.56
+1426295,TM Head,Powerplay,66,21,314.29
+1426296,Arshdeep Singh,Death Overs,4,3,133.33
+1426296,Ashutosh Sharma,Middle Overs,8,5,160.0
+1426296,C Green,Death Overs,21,9,233.33
+1426296,C Green,Middle Overs,25,18,138.89
+1426296,F du Plessis,Powerplay,9,7,128.57
+1426296,HV Patel,Death Overs,0,1,0.0
+1426296,JM Bairstow,Powerplay,27,16,168.75
+1426296,JM Sharma,Middle Overs,5,4,125.0
+1426296,KD Karthik,Death Overs,18,7,257.14
+1426296,LS Livingstone,Middle Overs,0,2,0.0
+1426296,MK Lomror,Death Overs,0,2,0.0
+1426296,P Simran Singh,Powerplay,6,4,150.0
+1426296,RD Chahar,Death Overs,1,2,50.0
+1426296,RD Chahar,Middle Overs,4,3,133.33
+1426296,RM Patidar,Middle Overs,34,12,283.33
+1426296,RM Patidar,Powerplay,21,11,190.91
+1426296,RR Rossouw,Middle Overs,21,9,233.33
+1426296,RR Rossouw,Powerplay,40,18,222.22
+1426296,SM Curran,Middle Overs,22,16,137.5
+1426296,Shashank Singh,Middle Overs,31,15,206.67
+1426296,Shashank Singh,Powerplay,6,4,150.0
+1426296,Swapnil Singh,Death Overs,1,1,100.0
+1426296,V Kohli,Death Overs,12,6,200.0
+1426296,V Kohli,Middle Overs,50,24,208.33
+1426296,V Kohli,Powerplay,30,17,176.47
+1426296,WG Jacks,Powerplay,12,7,171.43
+1426297,AM Rahane,Powerplay,1,5,20.0
+1426297,B Sai Sudharsan,Death Overs,7,3,233.33
+1426297,B Sai Sudharsan,Middle Overs,60,22,272.73
+1426297,B Sai Sudharsan,Powerplay,36,26,138.46
+1426297,DA Miller,Death Overs,16,11,145.45
+1426297,DJ Mitchell,Middle Overs,34,17,200.0
+1426297,DJ Mitchell,Powerplay,29,17,170.59
+1426297,M Shahrukh Khan,Death Overs,2,3,66.67
+1426297,MJ Santner,Death Overs,0,2,0.0
+1426297,MM Ali,Middle Overs,31,21,147.62
+1426297,MM Ali,Powerplay,25,15,166.67
+1426297,MS Dhoni,Death Overs,26,11,236.36
+1426297,R Ravindra,Powerplay,1,2,50.0
+1426297,RA Jadeja,Death Overs,3,4,75.0
+1426297,RA Jadeja,Middle Overs,15,6,250.0
+1426297,RD Gaikwad,Powerplay,0,3,0.0
+1426297,S Dube,Death Overs,1,3,33.33
+1426297,S Dube,Middle Overs,20,10,200.0
+1426297,SN Thakur,Death Overs,3,4,75.0
+1426297,Shubman Gill,Death Overs,8,7,114.29
+1426297,Shubman Gill,Middle Overs,61,32,190.62
+1426297,Shubman Gill,Powerplay,35,16,218.75
+1426298,A Kamboj,Middle Overs,2,2,100.0
+1426298,AD Russell,Middle Overs,24,14,171.43
+1426298,HH Pandya,Middle Overs,2,4,50.0
+1426298,Ishan Kishan,Powerplay,40,22,181.82
+1426298,MA Starc,Middle Overs,2,2,100.0
+1426298,N Rana,Middle Overs,26,15,173.33
+1426298,N Rana,Powerplay,7,8,87.5
+1426298,N Wadhera,Middle Overs,3,3,100.0
+1426298,Naman Dhir,Middle Overs,17,6,283.33
+1426298,PD Salt,Powerplay,6,5,120.0
+1426298,PP Chawla,Middle Overs,1,2,50.0
+1426298,RG Sharma,Middle Overs,1,4,25.0
+1426298,RG Sharma,Powerplay,18,20,90.0
+1426298,RK Singh,Middle Overs,20,12,166.67
+1426298,Ramandeep Singh,Middle Overs,17,8,212.5
+1426298,SA Yadav,Middle Overs,11,13,84.62
+1426298,SA Yadav,Powerplay,0,1,0.0
+1426298,SP Narine,Powerplay,0,1,0.0
+1426298,SS Iyer,Powerplay,7,10,70.0
+1426298,TH David,Middle Overs,0,3,0.0
+1426298,Tilak Varma,Middle Overs,32,17,188.24
+1426298,VR Iyer,Middle Overs,5,3,166.67
+1426298,VR Iyer,Powerplay,37,18,205.56
+1426299,DJ Mitchell,Middle Overs,0,1,0.0
+1426299,DJ Mitchell,Powerplay,22,12,183.33
+1426299,Dhruv Jurel,Death Overs,17,10,170.0
+1426299,Dhruv Jurel,Middle Overs,11,8,137.5
+1426299,JC Buttler,Middle Overs,2,6,33.33
+1426299,JC Buttler,Powerplay,19,19,100.0
+1426299,MM Ali,Middle Overs,10,13,76.92
+1426299,R Ashwin,Death Overs,1,1,100.0
+1426299,R Parag,Death Overs,18,12,150.0
+1426299,R Parag,Middle Overs,29,23,126.09
+1426299,R Ravindra,Powerplay,27,18,150.0
+1426299,RA Jadeja,Middle Overs,5,6,83.33
+1426299,RD Gaikwad,Death Overs,9,6,150.0
+1426299,RD Gaikwad,Middle Overs,19,23,82.61
+1426299,RD Gaikwad,Powerplay,14,12,116.67
+1426299,S Dube,Middle Overs,18,11,163.64
+1426299,SB Dubey,Death Overs,0,1,0.0
+1426299,SV Samson,Middle Overs,14,17,82.35
+1426299,SV Samson,Powerplay,1,2,50.0
+1426299,Sameer Rizvi,Death Overs,15,8,187.5
+1426299,YBK Jaiswal,Powerplay,24,21,114.29
+1426300,AR Patel,Middle Overs,41,28,146.43
+1426300,AR Patel,Powerplay,16,11,145.45
+1426300,Abishek Porel,Powerplay,2,3,66.67
+1426300,C Green,Death Overs,24,14,171.43
+1426300,C Green,Middle Overs,8,10,80.0
+1426300,DA Warner,Powerplay,1,2,50.0
+1426300,F du Plessis,Powerplay,6,7,85.71
+1426300,I Sharma,Death Overs,0,4,0.0
+1426300,J Fraser-McGurk,Powerplay,21,8,262.5
+1426300,KD Karthik,Death Overs,0,2,0.0
+1426300,KV Sharma,Death Overs,6,4,150.0
+1426300,Kuldeep Yadav,Death Overs,5,9,55.56
+1426300,Kuldeep Yadav,Middle Overs,1,1,100.0
+1426300,Kumar Kushagra,Powerplay,2,3,66.67
+1426300,MK Lomror,Death Overs,7,3,233.33
+1426300,MK Lomror,Middle Overs,6,5,120.0
+1426300,Mukesh Kumar,Death Overs,2,6,33.33
+1426300,Mukesh Kumar,Middle Overs,1,1,100.0
+1426300,RM Patidar,Middle Overs,22,17,129.41
+1426300,RM Patidar,Powerplay,30,15,200.0
+1426300,Rasikh Salam,Middle Overs,10,12,83.33
+1426300,SD Hope,Middle Overs,8,8,100.0
+1426300,SD Hope,Powerplay,21,15,140.0
+1426300,Swapnil Singh,Death Overs,0,1,0.0
+1426300,T Stubbs,Middle Overs,3,4,75.0
+1426300,V Kohli,Powerplay,27,13,207.69
+1426300,WG Jacks,Middle Overs,30,22,136.36
+1426300,WG Jacks,Powerplay,11,7,157.14
+1426302,A Badoni,Middle Overs,2,3,66.67
+1426302,A Badoni,Powerplay,4,6,66.67
+1426302,AR Patel,Death Overs,14,10,140.0
+1426302,Abishek Porel,Middle Overs,13,14,92.86
+1426302,Abishek Porel,Powerplay,45,19,236.84
+1426302,Arshad Khan,Death Overs,34,17,200.0
+1426302,Arshad Khan,Middle Overs,24,16,150.0
+1426302,DJ Hooda,Powerplay,0,2,0.0
+1426302,J Fraser-McGurk,Powerplay,0,2,0.0
+1426302,KH Pandya,Middle Overs,18,18,100.0
+1426302,KL Rahul,Powerplay,5,3,166.67
+1426302,MP Stoinis,Powerplay,5,7,71.43
+1426302,N Pooran,Middle Overs,20,11,181.82
+1426302,N Pooran,Powerplay,41,16,256.25
+1426302,Naveen-ul-Haq,Death Overs,2,4,50.0
+1426302,Q de Kock,Powerplay,12,8,150.0
+1426302,RR Pant,Death Overs,4,2,200.0
+1426302,RR Pant,Middle Overs,29,21,138.1
+1426302,Ravi Bishnoi,Death Overs,2,2,100.0
+1426302,SD Hope,Middle Overs,9,6,150.0
+1426302,SD Hope,Powerplay,29,21,138.1
+1426302,T Stubbs,Death Overs,36,12,300.0
+1426302,T Stubbs,Middle Overs,21,13,161.54
+1426302,Yudhvir Singh,Death Overs,0,1,0.0
+1426302,Yudhvir Singh,Middle Overs,14,6,233.33
+1426303,Ashutosh Sharma,Death Overs,16,9,177.78
+1426303,Ashutosh Sharma,Middle Overs,1,2,50.0
+1426303,Avesh Khan,Death Overs,3,2,150.0
+1426303,D Ferreira,Death Overs,2,2,100.0
+1426303,D Ferreira,Middle Overs,5,6,83.33
+1426303,Dhruv Jurel,Middle Overs,0,1,0.0
+1426303,JM Bairstow,Middle Overs,2,4,50.0
+1426303,JM Bairstow,Powerplay,12,18,66.67
+1426303,JM Sharma,Middle Overs,22,20,110.0
+1426303,P Simran Singh,Powerplay,6,4,150.0
+1426303,R Ashwin,Middle Overs,28,19,147.37
+1426303,R Parag,Death Overs,14,11,127.27
+1426303,R Parag,Middle Overs,33,22,150.0
+1426303,R Parag,Powerplay,1,1,100.0
+1426303,R Powell,Middle Overs,4,5,80.0
+1426303,RR Rossouw,Powerplay,22,13,169.23
+1426303,SM Curran,Death Overs,17,8,212.5
+1426303,SM Curran,Middle Overs,42,28,150.0
+1426303,SM Curran,Powerplay,4,5,80.0
+1426303,SV Samson,Powerplay,18,15,120.0
+1426303,Shashank Singh,Powerplay,0,2,0.0
+1426303,T Kohler-Cadmore,Middle Overs,0,1,0.0
+1426303,T Kohler-Cadmore,Powerplay,18,22,81.82
+1426303,TA Boult,Death Overs,12,9,133.33
+1426303,YBK Jaiswal,Powerplay,4,4,100.0
+1426305,A Badoni,Death Overs,22,10,220.0
+1426305,Arshad Khan,Death Overs,0,1,0.0
+1426305,D Brevis,Middle Overs,13,7,185.71
+1426305,D Brevis,Powerplay,10,13,76.92
+1426305,D Padikkal,Powerplay,0,1,0.0
+1426305,DJ Hooda,Middle Overs,6,7,85.71
+1426305,DJ Hooda,Powerplay,5,2,250.0
+1426305,HH Pandya,Middle Overs,16,13,123.08
+1426305,Ishan Kishan,Death Overs,6,5,120.0
+1426305,Ishan Kishan,Middle Overs,8,10,80.0
+1426305,KH Pandya,Death Overs,12,7,171.43
+1426305,KL Rahul,Death Overs,0,1,0.0
+1426305,KL Rahul,Middle Overs,35,23,152.17
+1426305,KL Rahul,Powerplay,20,17,117.65
+1426305,MP Stoinis,Powerplay,28,22,127.27
+1426305,N Pooran,Death Overs,8,5,160.0
+1426305,N Pooran,Middle Overs,67,24,279.17
+1426305,N Wadhera,Middle Overs,1,3,33.33
+1426305,Naman Dhir,Death Overs,49,19,257.89
+1426305,Naman Dhir,Middle Overs,13,9,144.44
+1426305,R Shepherd,Death Overs,1,1,100.0
+1426305,RG Sharma,Middle Overs,15,9,166.67
+1426305,RG Sharma,Powerplay,53,29,182.76
+1426305,SA Yadav,Middle Overs,0,3,0.0
+1426306,AM Rahane,Middle Overs,8,6,133.33
+1426306,AM Rahane,Powerplay,25,16,156.25
+1426306,C Green,Death Overs,16,6,266.67
+1426306,C Green,Middle Overs,22,11,200.0
+1426306,DJ Mitchell,Powerplay,4,6,66.67
+1426306,F du Plessis,Middle Overs,31,15,206.67
+1426306,F du Plessis,Powerplay,23,24,95.83
+1426306,GJ Maxwell,Death Overs,16,5,320.0
+1426306,KD Karthik,Death Overs,14,6,233.33
+1426306,MJ Santner,Middle Overs,3,4,75.0
+1426306,MK Lomror,Death Overs,0,1,0.0
+1426306,MS Dhoni,Death Overs,18,9,200.0
+1426306,MS Dhoni,Middle Overs,7,4,175.0
+1426306,R Ravindra,Middle Overs,35,18,194.44
+1426306,R Ravindra,Powerplay,26,19,136.84
+1426306,RA Jadeja,Death Overs,32,14,228.57
+1426306,RA Jadeja,Middle Overs,10,8,125.0
+1426306,RD Gaikwad,Powerplay,0,1,0.0
+1426306,RM Patidar,Death Overs,13,6,216.67
+1426306,RM Patidar,Middle Overs,28,17,164.71
+1426306,S Dube,Middle Overs,7,15,46.67
+1426306,SN Thakur,Death Overs,1,2,50.0
+1426306,V Kohli,Middle Overs,19,11,172.73
+1426306,V Kohli,Powerplay,28,18,155.56
+1426307,Abdul Samad,Death Overs,11,8,137.5
+1426307,Abhishek Sharma,Middle Overs,23,10,230.0
+1426307,Abhishek Sharma,Powerplay,43,18,238.89
+1426307,Ashutosh Sharma,Death Overs,2,3,66.67
+1426307,Atharva Taide,Middle Overs,18,9,200.0
+1426307,Atharva Taide,Powerplay,28,18,155.56
+1426307,H Klaasen,Death Overs,8,6,133.33
+1426307,H Klaasen,Middle Overs,34,20,170.0
+1426307,JM Sharma,Death Overs,32,15,213.33
+1426307,Nithish Kumar Reddy,Middle Overs,33,19,173.68
+1426307,Nithish Kumar Reddy,Powerplay,4,6,66.67
+1426307,P Simran Singh,Middle Overs,32,21,152.38
+1426307,P Simran Singh,Powerplay,39,24,162.5
+1426307,RA Tripathi,Powerplay,33,18,183.33
+1426307,RR Rossouw,Death Overs,2,3,66.67
+1426307,RR Rossouw,Middle Overs,47,21,223.81
+1426307,Sanvir Singh,Death Overs,6,4,150.0
+1426307,Shahbaz Ahmed,Death Overs,0,1,0.0
+1426307,Shahbaz Ahmed,Middle Overs,3,5,60.0
+1426307,Shashank Singh,Middle Overs,2,4,50.0
+1426307,Shivam Singh,Death Overs,2,3,66.67
+1426307,TM Head,Powerplay,0,1,0.0
+1426309,Abdul Samad,Middle Overs,16,12,133.33
+1426309,Abhishek Sharma,Powerplay,3,4,75.0
+1426309,B Kumar,Middle Overs,0,4,0.0
+1426309,H Klaasen,Middle Overs,24,13,184.62
+1426309,H Klaasen,Powerplay,8,8,100.0
+1426309,Nithish Kumar Reddy,Powerplay,9,10,90.0
+1426309,PJ Cummins,Death Overs,26,16,162.5
+1426309,PJ Cummins,Middle Overs,4,8,50.0
+1426309,RA Tripathi,Middle Overs,29,17,170.59
+1426309,RA Tripathi,Powerplay,26,18,144.44
+1426309,Rahmanullah Gurbaz,Powerplay,23,14,164.29
+1426309,SP Narine,Powerplay,21,16,131.25
+1426309,SS Iyer,Middle Overs,57,23,247.83
+1426309,SS Iyer,Powerplay,1,1,100.0
+1426309,Sanvir Singh,Middle Overs,0,1,0.0
+1426309,Shahbaz Ahmed,Powerplay,0,1,0.0
+1426309,TM Head,Powerplay,0,2,0.0
+1426309,V Viyaskanth,Death Overs,7,5,140.0
+1426309,VR Iyer,Middle Overs,33,17,194.12
+1426309,VR Iyer,Powerplay,18,11,163.64
+1426310,C Green,Middle Overs,24,15,160.0
+1426310,C Green,Powerplay,3,6,50.0
+1426310,Dhruv Jurel,Middle Overs,8,8,100.0
+1426310,F du Plessis,Powerplay,17,14,121.43
+1426310,GJ Maxwell,Middle Overs,0,1,0.0
+1426310,KD Karthik,Death Overs,7,6,116.67
+1426310,KD Karthik,Middle Overs,4,7,57.14
+1426310,KV Sharma,Death Overs,5,4,125.0
+1426310,MK Lomror,Death Overs,17,10,170.0
+1426310,MK Lomror,Middle Overs,15,7,214.29
+1426310,R Parag,Death Overs,1,3,33.33
+1426310,R Parag,Middle Overs,35,23,152.17
+1426310,R Powell,Death Overs,16,8,200.0
+1426310,RM Patidar,Middle Overs,34,22,154.55
+1426310,SO Hetmyer,Death Overs,12,7,171.43
+1426310,SO Hetmyer,Middle Overs,14,7,200.0
+1426310,SV Samson,Middle Overs,8,8,100.0
+1426310,SV Samson,Powerplay,9,5,180.0
+1426310,Swapnil Singh,Death Overs,9,4,225.0
+1426310,T Kohler-Cadmore,Powerplay,20,15,133.33
+1426310,V Kohli,Middle Overs,0,2,0.0
+1426310,V Kohli,Powerplay,33,22,150.0
+1426310,YBK Jaiswal,Middle Overs,11,8,137.5
+1426310,YBK Jaiswal,Powerplay,34,22,154.55
+1426311,AK Markram,Powerplay,1,2,50.0
+1426311,Abdul Samad,Middle Overs,0,1,0.0
+1426311,Abhishek Sharma,Powerplay,12,5,240.0
+1426311,Dhruv Jurel,Death Overs,23,17,135.29
+1426311,Dhruv Jurel,Middle Overs,33,18,183.33
+1426311,H Klaasen,Death Overs,13,7,185.71
+1426311,H Klaasen,Middle Overs,35,25,140.0
+1426311,H Klaasen,Powerplay,2,2,100.0
+1426311,JD Unadkat,Death Overs,5,2,250.0
+1426311,Nithish Kumar Reddy,Middle Overs,5,10,50.0
+1426311,PJ Cummins,Death Overs,5,5,100.0
+1426311,R Ashwin,Middle Overs,0,3,0.0
+1426311,R Parag,Middle Overs,6,10,60.0
+1426311,R Powell,Death Overs,2,4,50.0
+1426311,R Powell,Middle Overs,4,8,50.0
+1426311,RA Tripathi,Powerplay,37,15,246.67
+1426311,SO Hetmyer,Middle Overs,4,10,40.0
+1426311,SV Samson,Middle Overs,2,3,66.67
+1426311,SV Samson,Powerplay,8,8,100.0
+1426311,Shahbaz Ahmed,Death Overs,13,10,130.0
+1426311,Shahbaz Ahmed,Middle Overs,5,8,62.5
+1426311,T Kohler-Cadmore,Powerplay,10,16,62.5
+1426311,TA Boult,Death Overs,0,3,0.0
+1426311,TM Head,Middle Overs,6,10,60.0
+1426311,TM Head,Powerplay,28,18,155.56
+1426311,YBK Jaiswal,Middle Overs,7,3,233.33
+1426311,YBK Jaiswal,Powerplay,35,18,194.44
+1426312,AK Markram,Middle Overs,4,10,40.0
+1426312,AK Markram,Powerplay,16,13,123.08
+1426312,Abdul Samad,Middle Overs,4,4,100.0
+1426312,Abhishek Sharma,Powerplay,2,5,40.0
+1426312,B Kumar,Death Overs,0,1,0.0
+1426312,H Klaasen,Middle Overs,16,17,94.12
+1426312,JD Unadkat,Death Overs,2,3,66.67
+1426312,JD Unadkat,Middle Overs,2,8,25.0
+1426312,Nithish Kumar Reddy,Powerplay,13,10,130.0
+1426312,PJ Cummins,Death Overs,13,11,118.18
+1426312,PJ Cummins,Middle Overs,11,8,137.5
+1426312,RA Tripathi,Powerplay,9,13,69.23
+1426312,Rahmanullah Gurbaz,Middle Overs,11,5,220.0
+1426312,Rahmanullah Gurbaz,Powerplay,28,27,103.7
+1426312,SP Narine,Powerplay,6,2,300.0
+1426312,SS Iyer,Middle Overs,6,3,200.0
+1426312,Shahbaz Ahmed,Middle Overs,8,7,114.29
+1426312,TM Head,Powerplay,0,1,0.0
+1426312,VR Iyer,Middle Overs,12,13,92.31
+1426312,VR Iyer,Powerplay,40,13,307.69
